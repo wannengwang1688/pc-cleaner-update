@@ -1,0 +1,1669 @@
+{
+  "updated": "2026-12-08",
+  "branches": [
+    {
+      "name": "游戏",
+      "items": [
+        {
+          "id": "dllfix",
+          "name": "新装系统缺 DLL",
+          "desc": "新装系统玩游戏缺 DLL，先装运行库",
+          "check": "file:%SystemRoot%\\System32\\d3dx9_43.dll",
+          "winget": "",
+          "url": "https://blog.csdn.net/vbcom/article/details/7245186",
+          "why": "新装的系统缺游戏要用的 DLL 和运行库。蓝奏云那个【必装运行环境】DirectX增强版v4.3.exe（116.8M）就是个一键包，里面是 DirectX + VC++ 运行库；但它作者随时可能下架，不用依赖它——工具里已有的“微软常用运行库”（VC++ 2005 到 2015-2026 全套）加“DirectX 修复”合起来就是同样的东西，而且都是稳定来源，不会下架。",
+          "without": "游戏打不开，报错缺 xxx.dll，或一进游戏就闪退、黑屏。",
+          "tutorial": [
+            "方法一（首选，官方 DirectX 修复工具）：点左边的“安装”，直接打开作者 vbcom 原贴，下最新版 DirectX Repair，解压后打开点“检测并修复”，把缺的 DirectX 组件补上，修完最好重启一次。",
+            "方法二（装运行库）：如果报的是 msvcp140.dll、vcruntime140.dll 这类，先装“微软常用运行库”：回应用安装，找到“微软常用运行库”卡片，打开下载页下 VC++ 合集（2005 到 2015-2026 全套），一路 Next。",
+            "方法三（备选，蓝奏云一键包）：【必装运行环境】DirectX增强版v4.3.exe，116.8M，DirectX + 运行库一次装完。地址 xtgame.lanzoul.com/imV6r35f8p3a，下回来直接装就行。",
+            "注意：蓝奏云是第三方分享，链接随时可能失效；优先走上面两种方法，实在不行再试这个。",
+            "验证：再打开之前报错缺 DLL 的游戏，能进了就是好了。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费；微软常用运行库和 DirectX 修复都是免费工具，蓝奏云一键包也是免费下载。"
+        },
+        {
+          "id": "directx-repair",
+          "name": "DirectX 修复工具",
+          "desc": "修 DirectX 缺 DLL、D3D 报错",
+          "check": "file:%USERPROFILE%\\Desktop\\DirectX Repair.exe|%USERPROFILE%\\Downloads\\DirectX Repair.exe",
+          "winget": "",
+          "url": "https://blog.csdn.net/vbcom/article/details/7245186",
+          "why": "游戏报缺 d3dx9_43.dll、XINPUT1_3.dll 这类 DirectX 文件，或者 DirectX 相关报错，基本都是 DirectX 组件缺了，跑一遍这个工具就能补上。",
+          "without": "不修的话，报缺 DLL 的游戏打不开，或者进游戏就闪退。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开作者原贴下载页，下最新版 DirectX Repair，解压后打开点“检测并修复”，修完最好重启一次。",
+            "方法二：自己打开浏览器，去 blog.csdn.net/vbcom 搜 DirectX Repair，下最新版。",
+            "验证：再打开之前报错缺 DLL 的游戏，能进了就是好了。",
+            "注意：这是作者 vbcom 原贴（CSDN），是这个工具的官方发布页，不是第三方转载。"
+          ],
+          "price": "免费",
+          "pricing": "免费，无内购。"
+        },
+        {
+          "id": "whitescreen",
+          "name": "软件白屏/一直加载",
+          "desc": "盒子软件白屏、一直加载的修复",
+          "check": "file:%USERPROFILE%\\Downloads\\软件一直加载或者白屏下这个.exe",
+          "winget": "",
+          "url": "https://xtgame.lanzoul.com/iaVb03epptfc",
+          "why": "这是 XBGAME 盒子软件白屏、一直加载时的专用修复小工具（2.3M），运行库里没有这个东西，替代不了。",
+          "without": "盒子软件一直加载、白屏，打不开、进不去。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 xtgame.lanzoul.com 下载安装。",
+            "这个不是运行库，是 XBGAME 盒子软件白屏、一直加载时的专用修复（2.3M）。",
+            "地址：xtgame.lanzoul.com/iaVb03epptfc，页面上有电信下载、联通下载、普通下载三个入口，选一个下回来运行就行。",
+            "注意：这只是针对盒子软件白屏的专用小工具，不是通用运行库；如果不是盒子软件白屏，不用装它。",
+            "注意：这个工具没有官网，只有蓝奏云这一个来源，作者随时可能下架，链接打不开就是没了，没有替代品。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费；这是 XBGAME 发的专用修复小工具，免费下载。"
+        },
+        {
+          "id": "steam",
+          "name": "Steam",
+          "desc": "PC 游戏平台",
+          "check": "reg:steam",
+          "winget": "Valve.Steam",
+          "url": "https://store.steampowered.com/about/",
+          "why": "Steam 是最大的 PC 游戏平台，不装它就玩不了 Steam 上的游戏，也领不了免费游戏和打折。",
+          "without": "只能玩网页小游戏，大作、联机都玩不了；别人送你的 Steam 游戏也装不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 store.steampowered.com 下安装包，一路 Next。",
+            "验证：开始菜单找到 Steam，打开能登录就是好了。",
+            "装完先去商店领免费游戏，再下你想玩的游戏。"
+          ],
+          "price": "免费",
+          "pricing": "平台本身免费，下载、注册、领免费游戏都不花钱；游戏要另外买，打折时很便宜。"
+        },
+        {
+          "id": "vcredist",
+          "name": "微软常用运行库",
+          "desc": "VC++ 运行库，游戏必备",
+          "check": "reg:Microsoft Visual C++ 2015-2022",
+          "winget": "Microsoft.VCRedist.2015+.x64",
+          "url": "https://www.ghxi.com/yxkhj.html",
+          "why": "很多游戏启动要 VC++ 运行库，装了游戏才能打开。",
+          "without": "游戏打不开，报错“缺失 msvcp140.dll / vcruntime140.dll”。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.ghxi.com 下安装包，一路 Next。",
+            "验证：再打开之前报错的游戏，能进了就是好了。",
+            "注意：这是运行库合集，装完不用打开，游戏自己会调用。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费；微软 VC++ 运行库是免费的，合集包也是免费下载。"
+        },
+        {
+          "id": "epic",
+          "name": "EPIC 游戏商城",
+          "desc": "每周领免费游戏",
+          "check": "reg:epic games launcher",
+          "winget": "EpicGames.EpicGamesLauncher",
+          "url": "https://store.epicgames.com/en-US/download",
+          "why": "Epic 每周送免费游戏，不装领不到，还有不少独占大作。",
+          "without": "领不到 Epic 的免费游戏和独占。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 store.epicgames.com 下安装包，一路 Next。",
+            "验证：打开 Epic，登录账号，商店里能看到本周免费游戏就是好了。",
+            "每周记得去领一次免费游戏，不领就过期了。"
+          ],
+          "price": "免费",
+          "pricing": "平台本身免费，每周领一款免费游戏；游戏要另外买。"
+        },
+        {
+          "id": "leigod",
+          "name": "雷神加速器",
+          "desc": "联机加速，降延迟",
+          "check": "reg:雷神加速器",
+          "winget": "",
+          "url": "https://www.leigod.com/",
+          "why": "玩外服、联机游戏要加速，不然延迟高、卡顿、掉线。",
+          "without": "联机卡、掉线、进不去服务器。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 www.leigod.com 下载安装。",
+            "打开官网，下安装包，装完注册登录。",
+            "选你要玩的游戏，点加速，再进游戏。",
+            "验证：游戏里延迟从两三百降到几十就是有效果。",
+            "注意：雷神按分钟计费，不玩记得点停止，免得一直扣时间。"
+          ],
+          "price": "付费",
+          "pricing": "按分钟计费，用多少扣多少；新用户可用邀请码兑免费时长（工具里雷神详情有说明，邀请码待补充）。不玩记得点停止，免得一直扣时间。"
+        },
+        {
+          "id": "gamepp",
+          "name": "游戏加加",
+          "desc": "游戏里看帧数、温度",
+          "check": "reg:游戏加加",
+          "winget": "",
+          "url": "https://www.gamepp.com/",
+          "why": "能在游戏里实时看 FPS、CPU/GPU 温度，知道硬件有没有瓶颈。",
+          "without": "不知道游戏跑多少帧，出问题不知道是硬件还是设置。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 www.gamepp.com 下载安装。",
+            "打开官网，下安装包，一路 Next。",
+            "打开游戏加加，设置好显示位置和热键，再进游戏。",
+            "验证：进游戏后角落能看到帧数、温度就是好了。"
+          ],
+          "price": "免费+付费",
+          "pricing": "基础版免费，看帧数、温度够用；专业版付费，解锁更多监控和高级功能。日常用免费版就行。"
+        }
+      ]
+    },
+    {
+      "name": "直播",
+      "items": [
+        {
+          "id": "obs",
+          "name": "OBS Studio",
+          "desc": "免费开源直播推流",
+          "check": "reg:OBS Studio",
+          "winget": "OBSProject.OBSStudio",
+          "url": "https://obsproject.com/download",
+          "why": "没有 OBS 就没法把游戏画面、摄像头推到直播平台，这是最常用的免费推流软件。",
+          "without": "开不了播，只能用平台自带的有局限的工具。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 obsproject.com 下安装包，一路 Next。",
+            "装完打开 OBS，按自动配置向导走，填直播平台的推流地址和推流码。",
+            "验证：点“开始推流”，直播平台后台能看到画面就是好了。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源软件，无水印、无时长限制。"
+        },
+        {
+          "id": "douyinlive",
+          "name": "抖音直播伴侣",
+          "desc": "抖音开播工具",
+          "check": "reg:抖音直播伴侣",
+          "winget": "",
+          "url": "https://streamingtool.douyin.com/",
+          "why": "在抖音开播要用它推流、看弹幕、管理直播间。",
+          "without": "抖音开不了播。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 streamingtool.douyin.com 下载安装。",
+            "打开 streamingtool.douyin.com，下安装包，一路 Next。",
+            "打开后用抖音账号登录，配置画面和声音，点开播。",
+            "验证：手机打开抖音，进你的直播间能看到画面就是好了。",
+            "注意：开播要先满足抖音的开播条件，具体以客户端提示为准。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费；抖音官方工具，不收钱。"
+        },
+        {
+          "id": "bililive",
+          "name": "哔哩哔哩直播姬",
+          "desc": "B 站开播工具",
+          "check": "reg:直播姬",
+          "winget": "",
+          "url": "https://link.bilibili.com/p/eden/download#/web",
+          "why": "在 B 站开播要用它推流、看弹幕、管理直播间。",
+          "without": "B 站开不了播。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 link.bilibili.com 下载安装。",
+            "打开下载页，下安装包，一路 Next。",
+            "打开后用 B 站账号登录，配置画面和声音，点开播。",
+            "验证：打开你的 B 站直播间，能看到画面就是好了。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费；B 站官方工具，不收钱。"
+        },
+        {
+          "id": "kuaishou",
+          "name": "快手直播伴侣",
+          "desc": "快手开播工具",
+          "check": "reg:快手直播伴侣",
+          "winget": "",
+          "url": "https://live.kuaishou.com/live-partner",
+          "price": "免费",
+          "pricing": "完全免费，无订阅费；但要先在快手 App 里完成实名认证并申请直播权限，才能开播。",
+          "why": "在快手开播要用它推流、看弹幕、管理直播间；而且完全免费，支持 1080P 高清推流、美颜、虚拟摄像头。",
+          "without": "快手开不了播。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 live.kuaishou.com 下载安装。",
+            "打开 live.kuaishou.com/live-partner，下安装包，一路 Next（只支持 Windows）。",
+            "打开后用快手账号扫码登录，配置画面和声音，点开播。",
+            "验证：手机打开快手，进你的直播间能看到画面就是好了。",
+            "注意：开播要先在快手 App 里实名认证并申请直播权限，具体以客户端提示为准。"
+          ]
+        },
+        {
+          "id": "vmix",
+          "name": "vMix",
+          "desc": "专业直播导播/中控，多机位切换",
+          "check": "reg:vMix",
+          "winget": "",
+          "url": "https://www.vmix.com/",
+          "price": "付费",
+          "pricing": "付费软件，Basic HD 版 $60 一次性买断；有 60 天免费试用，试用期内全部功能都能用。OBS 免费但没有 vMix 这种专业导播台。",
+          "why": "Windows 上最好的专业直播导播/中控软件（2026 年多家评测排第一）：多机位切换、混音、字幕、录制、推流一次搞定，还能接远程嘉宾。OBS 免费但偏基础，vMix 是更专业的导播台，适合要多机位、做专业直播的人。",
+          "without": "多机位直播只能用 OBS 手动切，效率低、容易出错；做不了专业导播台的效果。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 www.vmix.com 下载安装。",
+            "打开 vmix.com，下安装包，先装 60 天免费试用版。",
+            "装完打开 vMix，添加摄像头/画面源，设置推流地址和推流码。",
+            "验证：能切换机位、推流到直播平台就是好了。",
+            "注意：试用 60 天后要买 Basic HD（$60 一次性）才能继续用；如果只是单机位简单开播，免费的 OBS 就够了，不用买 vMix。"
+          ]
+        },
+        {
+          "id": "streamlabs",
+          "name": "Streamlabs Desktop",
+          "desc": "主播控场：弹幕提醒、礼物特效",
+          "check": "reg:Streamlabs",
+          "winget": "",
+          "url": "https://streamlabs.com/",
+          "price": "免费+付费",
+          "pricing": "基础版免费，能推流、用提醒和挂件；Ultra 付费版 $19/月（或 $189/年）解锁高级主题、多平台推流等。免费版够日常开播用。",
+          "why": "在 OBS 基础上加了主播最需要的控场东西：弹幕提醒、礼物特效、关注提醒、聊天挂件，开箱即用不用自己配插件；想多平台同时推流，Ultra 一键就能推。比 OBS 更适合想快速开播、要互动效果的主播；比 vMix 便宜、比 OBS 省事。",
+          "without": "开播没有弹幕提醒、礼物特效，观众互动少；要多平台推流得自己折腾。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 streamlabs.com 下载安装。",
+            "打开 streamlabs.com，下安装包，一路 Next。",
+            "打开后登录你的直播平台账号，按向导设置推流。",
+            "在左侧找提醒（Alerts）和挂件（Widgets），打开弹幕提醒、礼物特效，按自己喜好调样式。",
+            "验证：开播后弹幕、礼物提醒能正常显示就是好了。",
+            "注意：免费版够用，Ultra 是按月付费，不用可以不买；如果只要最基础的推流，免费的 OBS 也行，Streamlabs 胜在控场和互动开箱即用。"
+          ]
+        },
+        {
+          "id": "windchime",
+          "name": "风铃 WindChime",
+          "desc": "直播播控台：匿名提问+控场，OBS联动",
+          "check": "reg:WindChime",
+          "winget": "",
+          "url": "https://github.com/Morphling0717/WindChime",
+          "price": "免费",
+          "pricing": "完全免费，开源（MIT 协议）；Windows 安装程序可在 GitHub Releases 页直接下载，国内直连，不用翻墙。",
+          "why": "GitHub 上找到的开源直播播控台，专为独立主播做的控场工具：观众匿名提问，你在私人屏幕拆信、确认安全后再上屏，附图默认模糊防突脸，还能一键清屏、挂悬浮小窗边打游戏边控场；内置 OBS 浏览器源，一键接入 OBS 和直播姬。比平台自带的直播伴侣多了一个“控场”层——伴侣管推流，风铃管互动和上屏内容；而且免费开源，不像商业场控软件要按月付费。",
+          "without": "直播时观众提问、来信没法控场，恶意文字和图片直接上屏；想读信互动只能手动切画面，节奏容易断。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 github.com 下载安装。",
+            "打开 github.com/Morphling0717/WindChime，进 Releases 页下最新版 Windows 安装程序，装完打开。",
+            "先连你的提问箱：在提问箱网页后台生成一个“站点连接密钥”，粘贴到风铃桌面端，话题自动同步。",
+            "再接 OBS：在“直播工作台”点“OBS 采集设置”，选“本机浏览器源”，复制固定地址粘贴到 OBS“来源 → 浏览器”；也可以选“独立透明窗口”，在 OBS 添加“窗口捕获”选 WindChime Display。",
+            "开播后点“拆下一封”在私人屏幕拆信，确认安全点“确认并直接上屏”，恶意来信点“跳过拒绝”或“拒收并拉黑”；直播中按 Ctrl + Shift + H 一键清屏。",
+            "验证：OBS 画面里能看到风铃的播控内容、能拆信上屏就是好了。",
+            "注意：这是一个控场工具，不是推流工具，推流还是走 OBS 或直播伴侣；它只管互动和上屏内容。"
+          ]
+        },
+        {
+          "id": "bili-obs-plugin",
+          "name": "B站直播 OBS 插件",
+          "desc": "B站直播控制面板，直接嵌进 OBS",
+          "check": "file:%ProgramFiles%\\obs-studio\\obs-plugins\\64bit\\libbilibili-live-obs.dll|%ProgramFiles(x86)%\\obs-studio\\obs-plugins\\64bit\\libbilibili-live-obs.dll",
+          "winget": "",
+          "url": "https://github.com/devcxl/bilibili-live-obs-plugin",
+          "price": "免费",
+          "pricing": "完全免费，开源；从 GitHub Releases 页下载对应版本安装包。",
+          "why": "GitHub 上的开源 OBS 插件，把 B站直播的控制面板直接嵌进 OBS：扫码登录、改标题和分区、一键开播/停播、看推流信息和实时弹幕，不用在 OBS 和直播姬两个软件之间来回切。适合习惯用 OBS 推流、又想在 OBS 里直接管 B站直播的人；官方直播姬是独立软件，这个是 OBS 里的面板，各取所需。",
+          "without": "用 OBS 推 B站时，要开播、改标题、看弹幕得另外开直播姬，两个软件来回切。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 github.com 下载安装。",
+            "打开 github.com/devcxl/bilibili-live-obs-plugin，进 Releases 页下对应你系统的安装包（Windows 找 exe/msi，Linux 找 deb），按说明装好。",
+            "重启 OBS，菜单“停靠窗口 → B站直播工具”，点扫码登录，用 B站客户端扫码确认。",
+            "在面板里填标题、选分区，点“开始直播”，把推流地址和推流码复制到 OBS 设置里；要停播在面板点“停止直播”。",
+            "注意：OBS 里的“停止串流”不会结束 B站直播，停播要在面板里点；插件只支持单账号。",
+            "验证：能在 OBS 里看到 B站直播面板、扫码登录成功、能开播就是好了。"
+          ]
+        },
+        {
+          "id": "streamcap",
+          "name": "StreamCap",
+          "desc": "开源免费的直播录制软件，40+平台",
+          "check": "file:%USERPROFILE%\\Downloads\\StreamCap_1.0.3_Win_x64\\StreamCap.exe|%USERPROFILE%\\Desktop\\StreamCap\\StreamCap.exe|D:\\StreamCap\\StreamCap.exe",
+          "winget": "",
+          "url": "https://github.com/ihmily/StreamCap/releases",
+          "price": "免费",
+          "pricing": "完全免费，开源软件；从 GitHub Releases 页免费下载，不用登录、不用付费，没有时长和次数限制。",
+          "why": "开源免费的直播录制软件，支持 40+ 个直播平台（抖音、快手、B站、淘宝等）：开播自动录、定时录、录完自动转 mp4，还能推送开播提醒。想录别人的直播、保存直播回放、做直播切片，用它就行，不用再找收费的录屏软件。GitHub 开源项目，免费，没有水印和时长限制。",
+          "without": "想录直播只能用收费录屏软件，或者开着 OBS 手动录，错过开播就录不到了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 github.com 下载安装。",
+            "打开 github.com/ihmily/StreamCap/releases，下最新版 Windows 包（StreamCap_1.0.3_Win_x64.zip），解压到一个固定文件夹（比如 D:\\StreamCap）。",
+            "打开 StreamCap.exe，第一次启动比较慢，耐心等界面出来；Windows 如果提示不安全，点“仍要运行”。",
+            "添加要录的直播间：填直播间地址或主播号，选平台，设置保存路径和录制格式。",
+            "开播自动录：开启“循环监控”，主播一开播就自动开始录；也可以设定时任务，只在指定时间段检查。",
+            "验证：主播开播后，StreamCap 自动开始录制，录完在保存路径能看到 mp4 文件就是好了。",
+            "注意：录制结束后别马上打开文件，要等它自动转码完；初次启动慢是正常的，等一会就行。"
+          ]
+        },
+        {
+          "id": "mp3directcut",
+          "name": "mp3DirectCut",
+          "desc": "免费的 MP3 无损切割，374KB 小工具",
+          "check": "reg:mp3DirectCut",
+          "winget": "",
+          "url": "https://mpesch3.de/",
+          "price": "免费",
+          "pricing": "完全免费（Freeware），没有付费版；官网免费下载，374KB，没有广告、没有时长限制。",
+          "why": "专门切 MP3 的小工具，免费、只有 374KB，不用重新编码、切完音质一点不损。想快速截一段音乐、剪掉录音开头结尾、把长音频拆成几段，用它比 Audacity 快得多——Audacity 是全功能编辑器，打开慢、步骤多；mp3DirectCut 打开就能切，专做切割这一件事。适合直播前快速剪背景音乐、剪口播片段、做铃声。",
+          "without": "想快速截一段 MP3 得开 Audacity 这种大编辑器，步骤多、导出还要重新编码，音质还会损一点。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 mpesch3.de 下载安装。",
+            "打开 mpesch3.de，下最新版（2.40，374KB），装完打开。",
+            "把 MP3 拖进去，用鼠标选中要保留或要删掉的一段，点剪切/复制/粘贴，调好淡入淡出，保存。",
+            "验证：切完导出，打开听一下，音质没变、要的部分都在就是好了。",
+            "注意：它只切 MP3 和 AAC，不切 WAV/FLAC；要剪其他格式用 Audacity。切 MP3 时它不重新编码，所以音质无损、速度也快。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "视频制作",
+      "items": [
+        {
+          "id": "capcut",
+          "name": "剪映",
+          "desc": "最容易上手的免费剪辑",
+          "check": "reg:剪映",
+          "winget": "ByteDance.CapCut",
+          "url": "https://www.capcut.cn/",
+          "why": "最容易上手的免费剪辑软件，模板多，剪短视频最快。",
+          "without": "剪视频要去学更复杂的 PR/达芬奇，上手慢。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.capcut.cn 下安装包，一路 Next。",
+            "打开 capcut.cn，下 Windows 版安装包，一路 Next。",
+            "打开剪映，点“开始创作”，导入视频就能剪。",
+            "验证：能导入视频、加字幕、导出就是好了。",
+            "剪短视频、发抖音快手，剪映够用了。"
+          ],
+          "price": "免费+付费",
+          "pricing": "基础剪辑免费；VIP 付费，解锁高级模板、特效、素材。剪短视频免费版够用。"
+        },
+        {
+          "id": "davinci",
+          "name": "达芬奇",
+          "desc": "免费专业调色剪辑",
+          "check": "reg:DaVinci Resolve",
+          "winget": "BlackmagicDesign.DaVinciResolve",
+          "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+          "why": "免费的专业调色剪辑软件，4K、大项目都扛得住，调色是行业标准。",
+          "without": "调色、剪 4K 只能用收费软件或剪映，效果和效率都差一截。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.blackmagicdesign.com 下安装包，一路 Next。",
+            "验证：打开达芬奇，能新建项目、导入 4K 视频就是好了。",
+            "注意：达芬奇吃显卡和内存，4K 剪辑建议 32G 内存起步。"
+          ],
+          "price": "免费+付费",
+          "pricing": "免费版功能已经很全，调色、剪 4K 都能做；Studio 付费版 $295 一次性，解锁更多特效和团队协作。普通剪辑免费版够用。"
+        },
+        {
+          "id": "premiere",
+          "name": "Premiere Pro",
+          "desc": "行业标准剪辑软件",
+          "check": "reg:Adobe Premiere Pro",
+          "winget": "",
+          "url": "https://www.adobe.com/products/premierepro.html",
+          "why": "行业标准的剪辑软件，很多教程都用它，跟教程学对得上号。",
+          "without": "跟教程学剪辑对不上号，很多 PR 工程文件打不开。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+            "方法二：自己打开浏览器，去 www.adobe.com 下载安装。",
+            "打开 Adobe 官网，下 Creative Cloud，先装 Creative Cloud 再装 Premiere Pro。",
+            "这是付费软件，要订阅，新用户一般有 7 天免费试用。",
+            "验证：打开 PR，能新建项目、导入视频就是好了。"
+          ],
+          "price": "付费",
+          "pricing": "订阅付费，新用户一般有 7 天免费试用；之后按月付费，具体价格以 Adobe 官网为准。"
+        },
+        {
+          "id": "ffmpeg",
+          "name": "FFmpeg",
+          "desc": "音视频转码必备",
+          "check": "cmd:ffmpeg -version",
+          "winget": "Gyan.FFmpeg",
+          "url": "https://ffmpeg.org/download.html",
+          "why": "转格式、压视频、提取音频都要它，很多剪辑工具底层都靠它。",
+          "without": "转不了格式，视频处理工具很多都依赖它，缺了会报错。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 ffmpeg -version，能显示版本就是好了。",
+            "常用：转格式 ffmpeg -i 输入.mp4 输出.mp3；压视频 ffmpeg -i 输入.mp4 -c:v libx264 输出.mp4。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源软件。"
+        },
+        {
+          "id": "potplayer",
+          "name": "PotPlayer",
+          "desc": "万能视频播放器",
+          "check": "reg:PotPlayer",
+          "winget": "Daum.PotPlayer",
+          "url": "https://potplayer.tv/",
+          "why": "万能播放器，什么格式都能放，看素材、检查成片方便。",
+          "without": "系统自带播放器很多格式放不了，看素材要来回转格式。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 potplayer.tv 下安装包，一路 Next。",
+            "打开 potplayer.tv，下安装包，一路 Next。",
+            "验证：右键一个视频，选 PotPlayer 打开，能正常播就是好了。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费。"
+        }
+      ]
+    },
+    {
+      "name": "编程",
+      "items": [
+        {
+          "id": "python",
+          "name": "Python",
+          "desc": "编程语言，AI、数据分析必备",
+          "check": "cmd:python --version",
+          "winget": "Python.Python.3.12",
+          "url": "https://www.python.org/downloads/",
+          "why": "写代码、跑 AI、数据分析都要 Python，没有它很多程序跑不起来。",
+          "without": "Python 程序打不开，AI 工具、脚本都用不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
+            "验证：新开一个 cmd，输入 python --version，能显示版本号就是装好了。",
+            "如果提示“不是内部命令”：说明没加 PATH，卸载重装并勾选 Add to PATH，或手动把 Python 安装目录加到系统环境变量 Path 里。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "pip",
+          "name": "pip",
+          "desc": "Python 包管理器（跟 Python 一起装）",
+          "check": "cmd:pip --version",
+          "winget": "",
+          "url": "https://pip.pypa.io/en/stable/installation/",
+          "why": "装 Python 的各种库都要 pip，没有它装不了第三方库。",
+          "without": "装不了第三方库，Python 很多功能用不了。",
+          "tutorial": [
+            "pip 跟着 Python 一起装，装好 Python 就有 pip，不用单独装。",
+            "pip 跟着 Python 一起装，装好 Python 就有 pip，不用单独装。",
+            "验证：新开 cmd 输入 pip --version。",
+            "如果提示不是内部命令：先确认 Python 装好了且加了 PATH；再试 python -m pip --version。",
+            "升级 pip：python -m pip install --upgrade pip。",
+            "国内加速：pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple（清华源）。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，跟着 Python 一起装。"
+        },
+        {
+          "id": "uv",
+          "name": "uv",
+          "desc": "新一代 Python 包管理，快很多",
+          "check": "cmd:uv --version",
+          "winget": "astral-sh.uv",
+          "url": "https://docs.astral.sh/uv/",
+          "why": "比 pip 快很多的包管理工具，还能直接管理 Python 版本。",
+          "without": "用 pip 也行，就是慢，装大项目等很久。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 docs.astral.sh 下安装包，一路 Next。",
+            "验证：新开终端输入 uv --version。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "desc": "JS 运行环境，前端、后端都用",
+          "check": "cmd:node --version",
+          "winget": "OpenJS.NodeJS.LTS",
+          "url": "https://nodejs.org/",
+          "why": "前端开发、跑 JS 程序都要 Node，没有它前端项目跑不起来。",
+          "without": "前端项目跑不起来，npm 这些也用不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 nodejs.org 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 node --version 和 npm --version，两个都有版本号就是好了。",
+            "如果提示不是内部命令：重装时确认勾选了 Add to PATH，或手动把 Node 安装目录加到 Path。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "npm",
+          "name": "npm",
+          "desc": "Node 包管理器（跟 Node 一起装）",
+          "check": "cmd:npm --version",
+          "winget": "",
+          "url": "https://docs.npmjs.com/",
+          "why": "装 JS 的各种包都要 npm，没有它前端项目缺依赖。",
+          "without": "前端项目缺依赖，跑不起来。",
+          "tutorial": [
+            "npm 跟着 Node.js 一起装，装好 Node.js 就有 npm，不用单独装。",
+            "npm 跟着 Node.js 一起装，装好 Node 就有 npm，不用单独装。",
+            "验证：新开 cmd 输入 npm --version。",
+            "升级 npm：npm install -g npm@latest。",
+            "国内加速：npm config set registry https://registry.npmmirror.com（淘宝镜像）。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，跟着 Node.js 一起装。"
+        },
+        {
+          "id": "pnpm",
+          "name": "pnpm",
+          "desc": "省磁盘的 Node 包管理器",
+          "check": "cmd:pnpm --version",
+          "winget": "pnpm.pnpm",
+          "url": "https://pnpm.io/installation",
+          "why": "比 npm 省磁盘、装得快，大项目尤其明显。",
+          "without": "用 npm 也行，就是占地方、装得慢。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 pnpm.io 下安装包，一路 Next。",
+            "前置：先装好 Node.js。",
+            "方法三：管理员 PowerShell 输入 iwr https://get.pnpm.io/install.ps1 -useb | iex。",
+            "验证：新开 cmd 输入 pnpm --version。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "yarn",
+          "name": "yarn",
+          "desc": "Node 包管理器，老牌稳定",
+          "check": "cmd:yarn --version",
+          "winget": "Yarn.Yarn",
+          "url": "https://yarnpkg.com/getting-started/install",
+          "why": "老牌包管理器，很多老项目指定用它。",
+          "without": "用 npm 也行，但有些项目指定 yarn，不装跑不起来。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 yarnpkg.com 下安装包，一路 Next。",
+            "前置：先装好 Node.js。",
+            "验证：新开 cmd 输入 yarn --version。",
+            "注意：新版 Yarn（2/3/4 代）要用 corepack enable 开启，装完 Node 后在 cmd 输入 corepack enable 再 yarn --version。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "bun",
+          "name": "bun",
+          "desc": "新一代 JS 运行时，启动很快",
+          "check": "cmd:bun --version",
+          "winget": "Oven-sh.Bun",
+          "url": "https://bun.sh/docs/installation",
+          "why": "新一代 JS 运行时，启动和安装都比 Node 快。",
+          "without": "用 Node 也行，就是慢一点。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 bun.sh 下安装包，一路 Next。",
+            "验证：新开终端输入 bun --version。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "deno",
+          "name": "deno",
+          "desc": "自带 TS 的 JS 运行时",
+          "check": "cmd:deno --version",
+          "winget": "DenoLand.Deno",
+          "url": "https://docs.deno.com/runtime/getting_started/installation/",
+          "why": "自带 TypeScript 支持和格式化、测试工具，不用再装一堆插件。",
+          "without": "用 Node + 配 TS 也行，就是麻烦。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 docs.deno.com 下安装包，一路 Next。",
+            "验证：新开终端输入 deno --version。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "ollama",
+          "name": "Ollama",
+          "desc": "本地跑大模型（AI 对话）",
+          "check": "cmd:ollama --version",
+          "winget": "Ollama.Ollama",
+          "url": "https://ollama.com/download",
+          "why": "本地跑大模型，不用联网、不用花钱调 API。",
+          "without": "只能用网页版 AI，本地跑不了模型。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 ollama --version；再输入 ollama list 看已下载的模型。",
+            "下模型：ollama pull llama3.1（第一次下载要几 GB，看网速等一会）。",
+            "跑模型：ollama run llama3.1，输入问题就能对话，Ctrl+D 退出。",
+            "注意：模型文件默认存在 C 盘用户目录，C 盘不够可以改环境变量 OLLAMA_MODELS 换位置。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+        },
+        {
+          "id": "powershell7",
+          "name": "PowerShell 7",
+          "desc": "新版命令行（pwsh，比 5.1 新）",
+          "check": "cmd:pwsh --version",
+          "winget": "Microsoft.PowerShell",
+          "url": "https://learn.microsoft.com/powershell/",
+          "why": "新版命令行，命令更多、更好用，很多新脚本都要求 7。",
+          "without": "用自带的 5.1 也行，但有些新脚本要 7 才能跑。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 learn.microsoft.com 下安装包，一路 Next。",
+            "Windows 自带的是 PowerShell 5.1（蓝色窗口），新版是 PowerShell 7（黑色窗口，命令是 pwsh）。",
+            "验证：新开终端输入 pwsh --version，显示 7.x 就是好了；输入 $PSVersionTable.PSVersion 也能看版本。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，微软官方。"
+        },
+        {
+          "id": "git",
+          "name": "Git",
+          "desc": "代码版本管理，必装",
+          "check": "cmd:git --version",
+          "winget": "Git.Git",
+          "url": "https://git-scm.com/download/win",
+          "why": "下代码、管理代码版本都要 Git，没有它下不了 GitHub 的代码。",
+          "without": "下不了 GitHub 的代码，也没法做版本管理。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 git-scm.com 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 git --version。",
+            "配身份：git config --global user.name \"你的名字\"，git config --global user.email \"你的邮箱\"。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "vscode",
+          "name": "VS Code",
+          "desc": "免费代码编辑器，最常用",
+          "check": "cmd:code --version",
+          "winget": "Microsoft.VisualStudioCode",
+          "url": "https://code.visualstudio.com/",
+          "why": "写代码最常用的免费编辑器，有提示、有插件，效率高。",
+          "without": "用记事本写代码也行，但没提示、没插件，效率低。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 code.visualstudio.com 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 code --version；或直接在开始菜单打开 VS Code。",
+            "装完建议在扩展里搜 Python、Prettier、Chinese 这些常用插件。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，微软官方。"
+        },
+        {
+          "id": "dotnet",
+          "name": ".NET SDK",
+          "desc": "微软开发平台，编译 C# 程序",
+          "check": "cmd:dotnet --version",
+          "winget": "Microsoft.DotNet.SDK.8",
+          "url": "https://dotnet.microsoft.com/download",
+          "why": "编译 C# 程序要它，没有它 C# 程序编不了。",
+          "without": "C# 程序编不了，只能运行别人编好的。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 dotnet.microsoft.com 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 dotnet --version。",
+            "注意：SDK 是开发用的，Runtime 是只运行用的；要编译程序装 SDK。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，微软官方。"
+        },
+        {
+          "id": "java",
+          "name": "Java JDK",
+          "desc": "Java 开发包，编译 Java 程序",
+          "check": "cmd:java --version",
+          "winget": "Microsoft.OpenJDK.21",
+          "url": "https://learn.microsoft.com/java/openjdk/download",
+          "why": "编译 Java 程序要它，没有它 Java 程序编不了。",
+          "without": "Java 程序编不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 learn.microsoft.com 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 java --version 和 javac --version。",
+            "注意：只装 JRE 只能运行，编译要装 JDK；这里装的是 JDK。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，微软 OpenJDK。"
+        },
+        {
+          "id": "go",
+          "name": "Go",
+          "desc": "谷歌开发语言，编译快",
+          "check": "cmd:go version",
+          "winget": "GoLang.Go",
+          "url": "https://go.dev/dl/",
+          "why": "编 Go 程序要它，Go 编译快、部署方便。",
+          "without": "Go 程序编不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 go.dev 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 go version。",
+            "Go 的包默认下到用户目录，国内用代理：go env -w GOPROXY=https://goproxy.cn,direct。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "desc": "系统级语言，性能好",
+          "check": "cmd:rustc --version",
+          "winget": "Rustlang.Rustup",
+          "url": "https://www.rust-lang.org/tools/install",
+          "why": "编 Rust 程序要它，Rust 性能好、内存安全。",
+          "without": "Rust 程序编不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.rust-lang.org 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 rustc --version 和 cargo --version。",
+            "注意：Rust 装完要新开终端才生效；编译时如果提示缺链接器，装一下 Visual Studio 生成工具（C++ 桌面开发）。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        },
+        {
+          "id": "docker",
+          "name": "Docker",
+          "desc": "容器，部署、隔离环境用",
+          "check": "cmd:docker --version",
+          "winget": "Docker.DockerDesktop",
+          "url": "https://www.docker.com/products/docker-desktop/",
+          "why": "跑容器、部署、隔离环境，别人配好的环境拉下来就能跑。",
+          "without": "部署要手动配环境，容易出“在我电脑上能跑”的问题。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 www.docker.com 下安装包，一路 Next。",
+            "前置：要开 Hyper-V 或 WSL 2，Win10 家庭版要先装 WSL 2；安装时会提示重启。",
+            "验证：装完打开 Docker Desktop，等右下角变绿，再在 cmd 输入 docker --version 和 docker run hello-world。",
+            "注意：Docker Desktop 个人免费，公司大团队用要看授权。"
+          ],
+          "price": "免费",
+          "pricing": "个人免费；公司大团队用要看授权。"
+        },
+        {
+          "id": "ffmpeg2",
+          "name": "FFmpeg",
+          "desc": "音视频转码、剪辑必备",
+          "check": "cmd:ffmpeg -version",
+          "winget": "Gyan.FFmpeg",
+          "url": "https://ffmpeg.org/download.html",
+          "why": "音视频转码、剪辑、处理都要它，很多工具底层都靠它。",
+          "without": "转不了格式，视频处理工具很多都依赖它，缺了会报错。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 ffmpeg -version。",
+            "常用：转格式 ffmpeg -i 输入.mp4 输出.mp3；压视频 ffmpeg -i 输入.mp4 -c:v libx264 输出.mp4。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源软件。"
+        },
+        {
+          "id": "cmake",
+          "name": "CMake",
+          "desc": "C/C++ 构建工具",
+          "check": "cmd:cmake --version",
+          "winget": "Kitware.CMake",
+          "url": "https://cmake.org/download/",
+          "why": "编 C/C++ 项目要它，没有它 C/C++ 项目编不了。",
+          "without": "C/C++ 项目编不了。",
+          "tutorial": [
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法二：自己打开浏览器，去 cmake.org 下安装包，一路 Next。",
+            "验证：新开 cmd 输入 cmake --version。",
+            "注意：CMake 是构建工具，编译 C/C++ 项目用的，常配合 Visual Studio 生成工具一起装。"
+          ],
+          "price": "免费",
+          "pricing": "完全免费，开源。"
+        }
+      ]
+    },
+    {
+      "name": "AI发烧友",
+      "sub": [
+        {
+          "name": "AI视频",
+          "items": [
+            {
+              "id": "python",
+              "name": "Python",
+              "desc": "ComfyUI、AI 视频工具都要它",
+              "check": "cmd:python --version",
+              "winget": "Python.Python.3.12",
+              "url": "https://www.python.org/downloads/",
+              "why": "ComfyUI、AI 视频工具都是 Python 写的，没它跑不起来。",
+              "without": "ComfyUI 这些都装不了。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 python --version，能显示版本号就是好了。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源。"
+            },
+            {
+              "id": "git",
+              "name": "Git",
+              "desc": "下 ComfyUI、AI 项目代码",
+              "check": "cmd:git --version",
+              "winget": "Git.Git",
+              "url": "https://git-scm.com/download/win",
+              "why": "下 ComfyUI、AI 模型代码都要 Git，没有它下不了。",
+              "without": "下不了 ComfyUI 和各种 AI 项目。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 git-scm.com 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 git --version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源。"
+            },
+            {
+              "id": "comfyui",
+              "name": "ComfyUI",
+              "desc": "最火的 AI 生图/生视频工具",
+              "check": "reg:Comfy Desktop;file:%LOCALAPPDATA%\\Programs\\Comfy Desktop\\Comfy Desktop.exe|%LOCALAPPDATA%\\Programs\\comfyui-electron\\ComfyUI.exe|%APPDATA%\\ComfyUI\\config.json|%USERPROFILE%\\ComfyUI\\main.py|%USERPROFILE%\\Desktop\\ComfyUI_windows_portable\\ComfyUI\\main.py|D:\\ComfyUI\\main.py|C:\\ComfyUI\\main.py",
+              "winget": "",
+              "url": "https://github.com/comfyanonymous/ComfyUI",
+              "why": "最火的 AI 生图/生视频工具，节点式操作，模型多，能做 AI 视频。",
+              "without": "做不了 AI 视频，只能用网页版，又贵又受限。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+                "方法二：自己打开浏览器，去 github.com 下载安装。",
+                "前置：先装好 Python 和 Git。",
+                "验证：浏览器打开 http://127.0.0.1:8188，能看到 ComfyUI 界面就是好了。",
+                "注意：第一次跑要下模型，模型文件放 ComfyUI\\models\\checkpoints 里面；显卡最好 8G 显存以上。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源；模型有免费的也有付费的，基础模型免费够用。"
+            },
+            {
+              "id": "ffmpeg",
+              "name": "FFmpeg",
+              "desc": "AI 视频转码、合成必备",
+              "check": "cmd:ffmpeg -version",
+              "winget": "Gyan.FFmpeg",
+              "url": "https://ffmpeg.org/download.html",
+              "why": "AI 生成的视频要转码、合成、加声音，都要 FFmpeg。",
+              "without": "生成的视频处理不了，合成、转格式都做不了。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 ffmpeg -version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源软件。"
+            },
+            {
+              "id": "ollama",
+              "name": "Ollama",
+              "desc": "本地跑大模型，写提示词",
+              "check": "cmd:ollama --version",
+              "winget": "Ollama.Ollama",
+              "url": "https://ollama.com/download",
+              "why": "本地跑大模型，写提示词、想文案不用联网、不用花钱。",
+              "without": "只能用网页版 AI，本地跑不了模型。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 ollama --version；下模型 ollama pull llama3.1，跑模型 ollama run llama3.1。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+            }
+          ]
+        },
+        {
+          "name": "AI声音",
+          "items": [
+            {
+              "id": "python",
+              "name": "Python",
+              "desc": "AI 声音工具都要它",
+              "check": "cmd:python --version",
+              "winget": "Python.Python.3.12",
+              "url": "https://www.python.org/downloads/",
+              "why": "AI 声音工具大多是 Python 写的，没它跑不起来。",
+              "without": "GPT-SoVITS 这些都跑不起来。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 python --version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源。"
+            },
+            {
+              "id": "ffmpeg",
+              "name": "FFmpeg",
+              "desc": "音频转格式、切分必备",
+              "check": "cmd:ffmpeg -version",
+              "winget": "Gyan.FFmpeg",
+              "url": "https://ffmpeg.org/download.html",
+              "why": "音频转格式、切分、合并都要它，AI 声音工具底层都靠它。",
+              "without": "音频处理不了，转格式、切分都做不了。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 ffmpeg -version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源软件。"
+            },
+            {
+              "id": "audacity",
+              "name": "Audacity",
+              "desc": "免费音频剪辑、录音",
+              "check": "reg:Audacity",
+              "winget": "Audacity.Audacity",
+              "url": "https://www.audacityteam.org/",
+              "why": "免费的音频剪辑软件，录音、降噪、剪音频都行。",
+              "without": "剪音频要去找收费软件。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 www.audacityteam.org 下安装包，一路 Next。",
+                "验证：打开 Audacity，能录音、导入音频就是好了。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源。"
+            },
+            {
+              "id": "gptsovits",
+              "name": "GPT-SoVITS",
+              "desc": "AI 克隆声音",
+              "check": "file:%USERPROFILE%\\GPT-SoVITS\\api_v2.py|D:\\GPT-SoVITS\\api_v2.py|%USERPROFILE%\\Desktop\\GPT-SoVITS\\api_v2.py",
+              "winget": "",
+              "url": "https://github.com/RVC-Boss/GPT-SoVITS",
+              "why": "AI 克隆声音，几分钟音频就能克隆一个人的声音，做 AI 配音。",
+              "without": "做不了 AI 配音，只能真人录。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+                "方法二：自己打开浏览器，去 github.com 下载安装。",
+                "前置：先装好 Python 和 Git。",
+                "cmd 输入 git clone https://github.com/RVC-Boss/GPT-SoVITS.git，下完进目录按项目说明装依赖（pip install -r requirements.txt）。",
+                "运行 api_v2.py 或 webui.py，浏览器打开项目给的地址就能用。",
+                "验证：能打开界面、上传音频、克隆出声音就是好了。",
+                "注意：第一次装依赖要花点时间，显卡最好 8G 显存以上；只克隆自己的声音或已授权的声音，别乱用别人的。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源；自己本地跑，不花钱。"
+            },
+            {
+              "id": "voicebox",
+              "name": "Voicebox",
+              "desc": "本地 AI 语音工作室，克隆+配音",
+              "check": "reg:Voicebox",
+              "winget": "",
+              "url": "https://voicebox.sh",
+              "price": "免费",
+              "pricing": "本地版完全免费（MIT 开源），不限时长、不限字符，不用登录、不用联网；有 Cloud（$12/年）和 Studio（$48/年）可选云端/高级版，但本地版免费就够用。",
+              "why": "本地运行的 AI 语音工作室，3 秒音频就能克隆声音，7 个 TTS 引擎、23 种语言，还能全局热键听写、让 AI Agent 用你的声音说话；全部本地运行，音频不上传、不花钱。比 GPT-SoVITS 更完整、更好装：GPT-SoVITS 要自己 git 克隆、装依赖、跑 Python，Voicebox 下个安装包点几下就能用，而且不只克隆，还能听写、配音、接 AI Agent。比 ElevenLabs（$22-99/月）便宜，而且声音不用上传到别人服务器。",
+              "without": "做不了 AI 配音、克隆不了声音；想用 AI 声音只能去网页版按月付费（如 ElevenLabs $22-99/月），而且声音要上传到别人服务器。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，直接打开官方下载页，下最新版（一点就到，不用自己找地址）。",
+                "方法二：自己打开浏览器，去 voicebox.sh 下载安装。",
+                "打开 voicebox.sh 或 GitHub releases 页，下 Windows 安装包（Voicebox_0.5.0_x64_en-US），装完首次启动会下载模型（TTS/Whisper/本地 LLM），按提示等一会。",
+                "克隆声音：录一段 3 秒以上的音频，创建一个语音配置文件，之后输入文字选这个声音就能合成。",
+                "听写：按全局热键，在任何应用里按住说话、松开就把转写结果贴进输入框。",
+                "验证：能录 3 秒音频克隆声音、输入文字合成语音就是好了。",
+                "注意：第一次下载模型要花点时间，看网速；显卡最好 8G 显存以上，CPU 也能跑就是慢点；只克隆自己的声音或已授权的声音，别乱用别人的。"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI文本",
+          "items": [
+            {
+              "id": "ollama",
+              "name": "Ollama",
+              "desc": "本地跑大模型，写东西问问题",
+              "check": "cmd:ollama --version",
+              "winget": "Ollama.Ollama",
+              "url": "https://ollama.com/download",
+              "why": "本地跑大模型，写东西、问问题不用联网、不用花钱调 API。",
+              "without": "只能用网页版 AI，本地跑不了模型。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 ollama --version；下模型 ollama pull llama3.1，跑模型 ollama run llama3.1。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+            },
+            {
+              "id": "python",
+              "name": "Python",
+              "desc": "跑 AI 文本工具、调接口",
+              "check": "cmd:python --version",
+              "winget": "Python.Python.3.12",
+              "url": "https://www.python.org/downloads/",
+              "why": "跑 AI 文本工具、调接口都要 Python。",
+              "without": "很多 AI 文本工具装不了。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 python --version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，开源。"
+            },
+            {
+              "id": "lmstudio",
+              "name": "LM Studio",
+              "desc": "本地大模型的图形界面",
+              "check": "reg:LM Studio",
+              "winget": "LMStudio.LMStudio",
+              "url": "https://lmstudio.ai/",
+              "why": "本地跑大模型的图形界面，点一点就能聊天，不用敲命令。",
+              "without": "只能用命令行跑模型，不方便。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 lmstudio.ai 下安装包，一路 Next。",
+                "验证：打开 LM Studio，搜一个模型下载，点开就能聊天就是好了。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，本地跑模型不花钱。"
+            },
+            {
+              "id": "vscode",
+              "name": "VS Code",
+              "desc": "写提示词、写代码",
+              "check": "cmd:code --version",
+              "winget": "Microsoft.VisualStudioCode",
+              "url": "https://code.visualstudio.com/",
+              "why": "写提示词、写代码、看 AI 生成的文本都方便。",
+              "without": "用记事本也行，但没效率。",
+              "tutorial": [
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法二：自己打开浏览器，去 code.visualstudio.com 下安装包，一路 Next。",
+                "验证：新开 cmd 输入 code --version。"
+              ],
+              "price": "免费",
+              "pricing": "完全免费，微软官方。"
+            }
+          ]
+        },
+        {
+          "name": "AI",
+          "items": [
+            {
+              "id": "ai-zhipu",
+              "name": "智谱 BigModel",
+              "desc": "【免费+付费】国内免费 API 兜底首选，Flash 永久免费",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\zhipu.txt",
+              "winget": "",
+              "url": "https://open.bigmodel.cn",
+              "price": "免费+付费",
+              "pricing": "新用户注册送 2000 万 Token（永久有效）；GLM-4.7-Flash 与 GLM-4.6V-Flash 输入输出全免费、永久（不限总量，只限并发）。旗舰 GLM-5.3 输入 8 元、输出 28 元/百万 Token。",
+              "why": "国内免费 API 的兜底首选：Flash 模型永久免费不限量 + 新用户另送 2000 万 Token，代码能力在国产免费模型里第一梯队。",
+              "without": "不装就没法白嫖国内最稳的免费 API，本地 Agent 只能走付费或国外渠道。",
+              "tutorial": [
+                "国内/国外：国内（北京），国内直连。",
+                "免费/付费：免费+付费。新用户 2000 万 Token 永久；GLM-4.7-Flash / GLM-4.6V-Flash 永久免费不限量。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口，可接进 Goose、OpenCode、Cline、Claude Code 等本地 Agent 工具。",
+                "方法一（推荐）：点左边的“安装”，直接打开智谱开放平台注册，实名后领 2000 万 Token，在 API Keys 里创建 Key。",
+                "方法二：自己打开浏览器，去 open.bigmodel.cn 注册。",
+                "接本地 Agent：把 Key 填进 Goose/OpenCode 的模型设置，Base URL 填 https://open.bigmodel.cn/api/paas/v4/。",
+                "验证：本地 Agent 里选 GLM 模型发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-tokenhub",
+              "name": "腾讯云 TokenHub",
+              "desc": "【免费+付费】每模型 100 万 Token，1 年有效，领到 12-31",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\tokenhub.txt",
+              "winget": "",
+              "url": "https://cloud.tencent.com/product/tokenhub",
+              "price": "免费+付费",
+              "pricing": "每个主账号、每个语言模型 100 万 Token，有效期 1 年（从领取日起 365 天）。活动领取截止 2026-12-31，过期不候。免费额度用完后如未开后付费，服务自动停止，不会偷偷扣钱。",
+              "why": "有效期最长的免费额度：每模型 100 万 Token、整整 1 年；还能直接接进 WorkBuddy 当模型源。",
+              "without": "不领就错过 1 年有效期的免费额度，2026-12-31 之后就领不到了。",
+              "tutorial": [
+                "国内/国外：国内（腾讯），国内直连。",
+                "免费/付费：免费+付费。每模型 100 万 Token，1 年有效；领取截止 2026-12-31。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（tokenhub.tencentmaas.com/v1），可接进本地 Agent；可接 WorkBuddy（设置→添加模型→供应商选腾讯云 TokenHub）。",
+                "方法一（推荐）：点左边的“安装”，打开腾讯云 TokenHub，注册+实名，开通后在模型广场领额度、创建 API Key。",
+                "方法二：自己打开浏览器，去 cloud.tencent.com/product/tokenhub。",
+                "注意：每个账号每个模型只能领一次，不可转让；领取截止 2026-12-31，赶紧领。",
+                "验证：本地 Agent 里用 TokenHub 的 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-doubao",
+              "name": "豆包（火山方舟 API）",
+              "desc": "【免费+付费】每天签到 200 万 Token，国内每日额度最大",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\doubao.txt",
+              "winget": "",
+              "url": "https://www.volcengine.com/product/ark",
+              "price": "免费+付费",
+              "pricing": "三层免费：① 安心体验每模型 50 万 Token 一次性（默认关闭，需手动开启）；② 每日签到 200 万 Token（每天手动签到，按自然日重置）；③ Doubao-Lite 永久免费不限总量。旗舰模型输入 3–6 元、输出最高 30 元/百万 Token。",
+              "why": "每天签到 200 万 Token 是国内 API 里每日额度最大的一档，适合天天用的重度用户。",
+              "without": "不装就没法每天白嫖 200 万 Token，只能走付费或别的平台。",
+              "tutorial": [
+                "国内/国外：国内（字节），国内直连。",
+                "免费/付费：免费+付费。每日签到 200 万 Token；Doubao-Lite 永久免费；安心体验每模型 50 万 Token 一次性。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（ark.cn-beijing.volces.com），可接进本地 Agent 工具。调用前要先在方舟控制台给模型建一个推理接入点，再创建 API Key。",
+                "方法一（推荐）：点左边的“安装”，打开火山方舟，注册+实名，建推理接入点、创建 API Key，每天记得签到领 200 万 Token。",
+                "方法二：自己打开浏览器，去 volcengine.com/product/ark。",
+                "注意：安心体验默认关闭，得手动开；免费 Token 不抵插件和知识库。",
+                "验证：本地 Agent 里用豆包 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-qwen",
+              "name": "通义千问（阿里云百炼）",
+              "desc": "【免费+付费】70+ 模型，每模型 100 万 Token，90 天",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\qwen.txt",
+              "winget": "",
+              "url": "https://bailian.console.aliyun.com",
+              "price": "免费+付费",
+              "pricing": "每模型 100 万 Token，90 天有效，仅华北 2（北京）地域；70+ 款模型每款各 100 万，合计超 7000 万 Token。免费额度只抵扣实时推理。Token Plan 个人版 Lite 60 元/月起。",
+              "why": "模型最全（70+ 款，千问 + DeepSeek + Kimi + GLM 都在一个平台），每模型 100 万免费额度够把流程跑通。",
+              "without": "不装就没法一次注册拿到 70+ 模型的免费额度，得每个平台各注册一遍。",
+              "tutorial": [
+                "国内/国外：国内（阿里），国内直连。",
+                "免费/付费：免费+付费。每模型 100 万 Token，90 天，仅华北 2（北京）；合计超 7000 万。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（dashscope.aliyuncs.com/compatible-mode/v1），可接进本地 Agent 工具；Qwen 另有开源权重模型，可用 Ollama 本地跑。",
+                "方法一（推荐）：点左边的“安装”，打开阿里云百炼，注册+实名，开通后切换到华北 2 地域，创建 API Key。",
+                "方法二：自己打开浏览器，去 bailian.console.aliyun.com。",
+                "注意：90 天过期、只限华北 2，过期后就得付费。",
+                "验证：本地 Agent 里用百炼 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-siliconflow",
+              "name": "硅基流动",
+              "desc": "【免费+付费】一个 Key 调 30+ 模型，模型超市",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\siliconflow.txt",
+              "winget": "",
+              "url": "https://cloud.siliconflow.cn",
+              "price": "免费+付费",
+              "pricing": "免费额度口径不一：多家来源称注册送约 1400 万–2000 万 Token；另有 2026-08 实测称实名送 16 元券 + 部分模型免费。教程里不写死数字，以注册后控制台显示为准。",
+              "why": "模型超市打法：一个 Key 能调 DeepSeek、Qwen、GLM、Kimi、Claude、Gemini 等 30+ 模型，不用每个平台各注册一遍。",
+              "without": "不装就得每个模型平台各注册一遍、各管一个 Key，麻烦。",
+              "tutorial": [
+                "国内/国外：国内，国内直连（免信用卡，手机号或 GitHub 注册）。",
+                "免费/付费：免费+付费。注册送 Token（约 1400 万–2000 万，各来源口径不一，以注册后控制台显示为准）。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（api.siliconflow.cn/v1），可接进本地 Agent 工具。",
+                "方法一（推荐）：点左边的“安装”，打开硅基流动，手机号或 GitHub 注册，实名后创建 API Key。",
+                "方法二：自己打开浏览器，去 cloud.siliconflow.cn。",
+                "注意：免费额度口径各家说法不一，注册后以控制台实际显示为准，别按网上的数字做预算。",
+                "验证：本地 Agent 里用硅基流动 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-deepseek",
+              "name": "DeepSeek",
+              "desc": "【免费+付费】聊天免费不限量，API 国产最便宜",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\deepseek.txt",
+              "winget": "",
+              "url": "https://chat.deepseek.com",
+              "price": "免费+付费",
+              "pricing": "聊天 App/网页免费，不限量。API 没有免费额度，第一次调用就开始计费，需先充值。API 价格：deepseek-flash 空闲 1 元/百万输入，高峰 2 元；工作日 9:00–12:00、14:00–18:00 为高峰，其余空闲（半价），周末全天空闲。",
+              "why": "聊天免费不限量、API 是国产里最便宜的一档，Flash 模型空闲时 1 元/百万输入。",
+              "without": "不装就没法用国产最便宜的 API 和免费不限量的聊天。",
+              "tutorial": [
+                "国内/国外：国内（北京），国内直连。",
+                "免费/付费：聊天免费+API 付费。聊天免费不限量；API 无免费额度，按量计费。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（api.deepseek.com），可接进本地 Agent 工具；另有开源权重模型，可用 Ollama/LM Studio 本地跑。",
+                "方法一（推荐）：点左边的“安装”，打开 DeepSeek 聊天，注册就能免费聊；要调 API 再去 api.deepseek.com 充值、创建 Key。",
+                "方法二：自己打开浏览器，去 chat.deepseek.com。",
+                "注意：API 没有任何免费额度，想白嫖 API 得走硅基流动、TokenHub 这类聚合平台。",
+                "验证：聊天发一句话能回，就是好了；API 在本地 Agent 里发一句话能回就是通了。"
+              ]
+            },
+            {
+              "id": "ai-gemini",
+              "name": "Google AI Studio / Gemini",
+              "desc": "【免费+付费】免费 API 额度最大，Flash 每天 1500 次",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\gemini.txt",
+              "winget": "",
+              "url": "https://aistudio.google.com",
+              "price": "免费+付费",
+              "pricing": "永久免费档，免信用卡。API 免费额度（每天太平洋时间午夜重置）：Gemini 2.5/3 Flash 1500 次/天；Gemini 2.5 Pro 50 次/天；Gemini 3 每月 5000 次。免费档的输入输出可能被 Google 拿去训练模型。",
+              "why": "免费 API 里额度最大的一档，Flash 每天 1500 次、不要信用卡、永久有效，适合当本地 Agent 的免费模型源。",
+              "without": "不装就没法白嫖额度最大的免费 API，只能走付费或别的平台。",
+              "tutorial": [
+                "国内/国外：国外（美国 Google），国内访问需科学上网，需 Google 账号。",
+                "免费/付费：免费+付费。Flash 1500 次/天、Pro 50 次/天、Gemini 3 每月 5000 次，免信用卡、永久有效。",
+                "本地模型对接：否（本身是云端 API）。但 API Key 可以接进本地 Agent 工具（Goose、OpenCode、Cline 等）当模型源。",
+                "方法一（推荐）：点左边的“安装”，打开 Google AI Studio，登录 Google 账号，在 Get API Key 里创建 Key。",
+                "方法二：自己打开浏览器，去 aistudio.google.com。",
+                "注意：国内要科学上网；免费档数据可能被用于训练。",
+                "验证：本地 Agent 里用 Gemini Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-chatgpt",
+              "name": "ChatGPT",
+              "desc": "【免费+付费】免费版文字对话不限量",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\chatgpt.txt",
+              "winget": "",
+              "url": "https://chatgpt.com",
+              "price": "免费+付费",
+              "pricing": "自 2026-08 起，免费版日常文字对话不限量（仅受防滥用限制）。限制在工具上：文件/图片上传 3 个/天；图片生成、语音、深度研究、数据分析各有单独限额（官方不公布具体数字，以应用内设置→用量显示为准）。付费 Go $8/月，Plus $20/月。",
+              "why": "免费版文字对话不限量，是日常问答最省事的入口。",
+              "without": "不装就没法用免费不限量的文字对话，只能走别的平台。",
+              "tutorial": [
+                "国内/国外：国外（美国 OpenAI），国内访问需科学上网。",
+                "免费/付费：免费+付费。日常文字对话不限量；文件上传 3 个/天；Go $8/月，Plus $20/月。",
+                "本地模型对接：否。ChatGPT 本身是云端服务，不能接 Ollama。OpenAI API 是付费的（无免费额度），可以接进本地 Agent 工具当模型源。",
+                "方法一（推荐）：点左边的“安装”，打开 chatgpt.com，注册账号就能免费聊。",
+                "方法二：自己打开浏览器，去 chatgpt.com。",
+                "注意：文件上传每天只有 3 个、不能接本地模型，重度用或要本地部署就别只押它。",
+                "验证：发一句话能回，就是好了。"
+              ]
+            },
+            {
+              "id": "ai-claude",
+              "name": "Claude",
+              "desc": "【免费+付费】写作质量最好，免费版给 Sonnet",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\claude.txt",
+              "winget": "",
+              "url": "https://claude.ai",
+              "price": "免费+付费",
+              "pricing": "官方不公布固定条数，是滚动 5 小时窗口 + 每周上限；第三方观察值约 15–40 条/5 小时窗口。免费版给 Sonnet 4.6 + Haiku 4.5，没有 Opus。付费 Pro $20/月，Max $100/月。",
+              "why": "免费版写作质量在同类里最好，Sonnet 模型 + Artifacts + 联网搜索都给免费用。",
+              "without": "不装就没法用写作最强的免费模型。",
+              "tutorial": [
+                "国内/国外：国外（美国 Anthropic），国内访问需科学上网。",
+                "免费/付费：免费+付费。滚动 5 小时窗口，观察值约 15–40 条/窗口（官方未公布固定数）；Pro $20/月。",
+                "本地模型对接：否。Claude 本身是云端服务，不能接 Ollama。Anthropic API 是付费的（无免费额度）。",
+                "方法一（推荐）：点左边的“安装”，打开 claude.ai，注册账号就能免费聊。",
+                "方法二：自己打开浏览器，去 claude.ai。",
+                "注意：免费条数不固定、没有 Opus、不能接本地模型，重度用要上 Pro。",
+                "验证：发一句话能回，就是好了。"
+              ]
+            },
+            {
+              "id": "ai-kimi",
+              "name": "Kimi（Moonshot）",
+              "desc": "【免费+付费】长文本强项，上下文 1M",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\kimi.txt",
+              "winget": "",
+              "url": "https://platform.moonshot.cn",
+              "price": "免费+付费",
+              "pricing": "API 没有常驻免费档。大陆手机号新用户送 15 元代金券（3 个月有效）；最低充值 $1 才能用 K3.1 Pro；累计充值满 $5 再返 $5 券。聊天 App 可免费下载使用，会员 Plus $19/月起。",
+              "why": "长文本是强项（上下文 1M），适合读长文档、做摘要。",
+              "without": "不装就没法用长文本最强的国产模型读大文档。",
+              "tutorial": [
+                "国内/国外：国内（北京），国内直连。",
+                "免费/付费：聊天免费+API 付费。API 无常驻免费档；新用户 15 元代金券（3 个月）。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口，可接进本地 Agent 工具；另有开源权重模型。",
+                "方法一（推荐）：点左边的“安装”，打开 Kimi 开放平台，大陆手机号注册领 15 元券、创建 API Key。",
+                "方法二：自己打开浏览器，去 platform.moonshot.cn。",
+                "注意：15 元券用完就得充钱，白嫖党不如选智谱或硅基流动。",
+                "验证：本地 Agent 里用 Kimi Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-wenxin",
+              "name": "文心一言（百度文心）",
+              "desc": "【免费+付费】个人聊天免费，ERNIE 5.1 国产第 1",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\wenxin.txt",
+              "winget": "",
+              "url": "https://wenxin.baidu.com",
+              "price": "免费+付费",
+              "pricing": "个人聊天免费（2025-04-01 起，百度账号登录就能用；协议只给个人、非商业使用权）。API：ERNIE Speed/Lite/Tiny 三个轻量模型免费（每月 10 万 Token/模型）；新用户实名送 20 元代金券（1 个月）。",
+              "why": "个人聊天免费、不用花钱，ERNIE 5.1 在榜单上排全球第 4、国产第 1。",
+              "without": "不装就没法免费聊 ERNIE 5.1。",
+              "tutorial": [
+                "国内/国外：国内（百度），国内直连。",
+                "免费/付费：个人免费+API 付费。个人聊天免费；API 轻量模型每月 10 万 Token/模型；新用户 20 元券（1 个月）。",
+                "本地模型对接：否。千帆 API 是百度自有协议，不是 OpenAI 兼容接口，不能直接填进 Goose/OpenCode/Cline；要接本地工具得自己写转换层。",
+                "方法一（推荐）：点左边的“安装”，打开文心一言，百度账号登录就能免费聊。",
+                "方法二：自己打开浏览器，去 wenxin.baidu.com。",
+                "注意：API 不是 OpenAI 兼容、接本地 Agent 工具最麻烦，免费 API 额度也最小（每月 10 万 Token）。",
+                "验证：发一句话能回，就是好了。"
+              ]
+            },
+            {
+              "id": "ai-bailian",
+              "name": "阿里云百炼",
+              "desc": "【免费+付费】70+ 模型一个入口，免费额度总量最大",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\bailian.txt",
+              "winget": "",
+              "url": "https://www.aliyun.com/product/bailian",
+              "price": "免费+付费",
+              "pricing": "新用户超 7000 万 Token（每款模型 100 万，70+ 款模型），90 天有效，仅华北 2（北京）地域。Token Plan 个人版 Lite 60 元/月起；夜间 22:00–次日 8:00 调用指定旗舰模型 4 折。",
+              "why": "70+ 模型一个入口，免费额度总量最大；和通义千问是同一个平台（百炼是平台，千问是模型）。",
+              "without": "不装就没法一次拿到 7000 万 Token 的免费额度。",
+              "tutorial": [
+                "国内/国外：国内（阿里），国内直连。",
+                "免费/付费：免费+付费。新用户超 7000 万 Token，90 天，仅华北 2；Lite 60 元/月起。",
+                "本地模型对接：能。API 是 OpenAI 兼容接口（dashscope.aliyuncs.com/compatible-mode/v1），可接进本地 Agent 工具。",
+                "方法一（推荐）：点左边的“安装”，打开阿里云百炼，注册+实名，开通后切换华北 2 地域，创建 API Key。",
+                "方法二：自己打开浏览器，去 aliyun.com/product/bailian。",
+                "注意：90 天过期、只限华北 2，过期后按量计费。",
+                "验证：本地 Agent 里用百炼 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-ark",
+              "name": "火山方舟",
+              "desc": "【免费+付费】豆包、DeepSeek 等多个模型一个入口",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\ark.txt",
+              "winget": "",
+              "url": "https://www.volcengine.com/product/ark",
+              "price": "免费+付费",
+              "pricing": "同豆包（方舟是平台，豆包是上面跑的模型；同一套免费规则）：每模型 50 万 Token 一次性（安心体验，需手动开启）；每日签到 200 万 Token；Doubao-Lite 永久免费。Agent Plan / Coding Plan 40 元/月起。",
+              "why": "想调豆包、DeepSeek 等多个模型、又不想每个平台各注册一遍，走方舟一个入口就行。",
+              "without": "不装就得每个模型平台各注册一遍。",
+              "tutorial": [
+                "国内/国外：国内（字节），国内直连。",
+                "免费/付费：免费+付费。每模型 50 万 Token 一次性；每日签到 200 万 Token；Doubao-Lite 永久免费。",
+                "本地模型对接：能。API 是 OpenAI 兼容 + Anthropic 兼容（ark.cn-beijing.volces.com），可接进本地 Agent 工具。",
+                "方法一（推荐）：点左边的“安装”，打开火山方舟，注册+实名，建推理接入点、创建 API Key。",
+                "方法二：自己打开浏览器，去 volcengine.com/product/ark。",
+                "注意：调用前要先建接入点、安心体验默认关闭。",
+                "验证：本地 Agent 里用方舟 Key 发一句话，能回话就是通了。"
+              ]
+            },
+            {
+              "id": "ai-jimeng",
+              "name": "即梦 AI",
+              "desc": "【免费+付费】每天 60 积分，做视频封面、配图首选",
+              "check": "file:%APPDATA%\\WangCleaner\\ai-setup\\jimeng.txt",
+              "winget": "",
+              "url": "https://jimeng.jianying.com",
+              "price": "免费+付费",
+              "pricing": "非会员每天 60 积分，当日有效，次日清零。文生图 8–16 积分/张；文生视频 10 秒约 60 积分。每天 60 积分约合 1 段 8 秒视频或 3–4 张图。免费版生成内容带水印、不可商用。会员基础 79 元/月（1080 积分/月）。",
+              "why": "做 AI 漫剧、做视频封面、做配图的首选免费入口，每天 60 积分够日常体验。",
+              "without": "不装就没法每天免费做图、做视频封面。",
+              "tutorial": [
+                "国内/国外：国内（字节），国内直连。",
+                "免费/付费：免费+付费。每天 60 积分（当日有效）；会员 79 元/月起。",
+                "本地模型对接：否。即梦是图片/视频生成平台，不是对话模型，没有免费对话 API；API 服务需标准会员及以上才有购买资格。",
+                "方法一（推荐）：点左边的“安装”，打开即梦 AI，国内手机号/抖音/微信账号登录，每天登录领当日 60 积分。",
+                "方法二：自己打开浏览器，去 jimeng.jianying.com。",
+                "注意：每天只有 60 积分、免费版有水印不能商用、不能接本地模型，重度创作要开会员。",
+                "验证：每天领到 60 积分、能生成一张图，就是好了。"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "桌面Agent",
+          "items": [
+            {
+              "id": "ag-goose",
+              "name": "Goose",
+              "desc": "【免费】Wang 已定主力，开源免费，Ollama 一等公民",
+              "check": "file:%LOCALAPPDATA%\\Programs\\Goose\\Goose.exe|file:%ProgramFiles%\\Goose\\Goose.exe",
+              "winget": "",
+              "url": "https://github.com/aaif-goose/goose",
+              "price": "免费",
+              "pricing": "完全免费（Apache 2.0 开源）。只付模型调用费；用 Ollama 本地模型 = 0 元。无额度限制。",
+              "why": "Wang 已定的主力路线：开源免费、Ollama 本地模型一等公民、完全离线可用、社区最大（52,000+ stars）；gpt-oss-20b 在 16GB 显存上能跑、64K 上下文够用。",
+              "without": "不装就没有趁手的本地 Agent，只能手动调 API 或用网页版。",
+              "tutorial": [
+                "国内/国外：国外开源（下载无墙，模型调用看网络）。",
+                "免费/付费：完全免费。只付模型调用费；用 Ollama 本地模型 = 0 元。",
+                "本地模型对接：能，首选。Ollama 支持是一等公民，可直接连 Ollama 用本地模型，全程离线可用。支持 15+ 供应商。",
+                "需要环境：先装 Ollama（见编程分支），拉模型 gpt-oss-20b；上下文按 64K（128K 不行，Wang 实测）。注意 Goose 每次请求自带约 3300 Token 系统提示，要给 Ollama 留足上下文。",
+                "方法一（推荐）：点左边的“安装”，直接打开 Goose GitHub 下载 Windows 客户端，装完在设置里选 Ollama、填模型 gpt-oss-20b。",
+                "方法二：自己打开浏览器，去 github.com/aaif-goose/goose 下客户端。",
+                "验证：打开 Goose，问一句话，本地模型能回话就是好了。"
+              ]
+            },
+            {
+              "id": "ag-opencode",
+              "name": "OpenCode",
+              "desc": "【免费】写代码第一，开源免费，终端里就能用",
+              "check": "cmd:opencode --version",
+              "winget": "",
+              "url": "https://opencode.ai",
+              "price": "免费",
+              "pricing": "免费（MIT 开源）。只付模型调用费；用 Ollama 本地模型 = 0 元。OpenCode Console 免费模型轮换（每天有请求上限）。付费版 Go $10/月、Go Plus $40/月。",
+              "why": "写代码的第一选择：开源免费、231,000+ stars、终端里就能用、Ollama 自动识别、免费模型轮换白嫖。",
+              "without": "不装就没法在终端里用免费的本地模型写代码。",
+              "tutorial": [
+                "国内/国外：国外开源（下载无墙）。",
+                "免费/付费：免费。只付模型调用费；用 Ollama 本地模型 = 0 元；Console 免费模型轮换每天有上限。",
+                "本地模型对接：能。Ollama、LM Studio、vLLM 自动识别；支持 200+ 供应商。本地模型推荐 Qwen3.8-27B 或 qwen3:8b。",
+                "需要环境：Node.js；本地用需 Ollama。命令：npm install -g opencode。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可改），然后 winget 自动装 Node.js，再在命令行装 OpenCode。",
+                "方法二：自己打开浏览器，去 opencode.ai 按文档装。",
+                "验证：命令行输入 opencode --version，能显示版本号，再输入 ollama launch opencode --model qwen3.8，能对话就是好了。"
+              ]
+            },
+            {
+              "id": "ag-codex",
+              "name": "Codex（--oss）",
+              "desc": "【免费】OpenAI 官方开源，--oss 接本地模型不限量",
+              "check": "cmd:codex --version",
+              "winget": "",
+              "url": "https://github.com/openai/codex",
+              "price": "免费",
+              "pricing": "CLI 免费装（Rust 编写）。--oss 模式接本地模型免费不限量。用 OpenAI 模型需订阅 Plus $20/月起。",
+              "why": "OpenAI 官方出品、开源免费、--oss 模式接本地模型不限量，和 Wang 的 gpt-oss-20b 是绝配。",
+              "without": "不装就没法用 OpenAI 官方的 CLI 接本地模型写代码。",
+              "tutorial": [
+                "国内/国外：国外开源（下载无墙）。",
+                "免费/付费：免费。--oss + 本地模型 = 免费不限量；用 OpenAI 模型按订阅计费。",
+                "本地模型对接：能。--oss 标志直连本地 Ollama 或 LM Studio，免费不限量。默认本地模型 gpt-oss:20b（14GB）。Ollama 建议上下文不低于 64k。",
+                "需要环境：Node.js（npm install -g @openai/codex）；Ollama 0.13.4+。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径，再用 winget 自动装 Node.js，然后命令行装 Codex。",
+                "方法二：自己打开浏览器，去 github.com/openai/codex 按文档装。",
+                "注意：2026 年爆过 2 个 CVE（已在 0.131.0 修复），装之前先更新到最新版，别从搜索引擎广告里的假安装包下载。",
+                "验证：命令行输入 codex --version 能显示版本号，ollama launch codex 能对话就是好了。"
+              ]
+            },
+            {
+              "id": "ag-cline",
+              "name": "Cline",
+              "desc": "【免费】VS Code 里最强的开源 Agent，Ollama 一等公民",
+              "check": "file:%USERPROFILE%\\.vscode\\extensions\\saoudrizwan.claude-dev",
+              "winget": "",
+              "url": "https://cline.bot",
+              "price": "免费",
+              "pricing": "免费（Apache 2.0 开源）。只付模型调用费；用 Ollama 本地模型 = 0 元。ClinePass $9.99/月可选，不强制。",
+              "why": "VS Code 里最强的开源 Agent：72,000+ stars、Ollama 一等公民、30+ 模型随便换、数据不出本机。",
+              "without": "不装就没法在 VS Code 里用免费的本地模型当 Agent。",
+              "tutorial": [
+                "国内/国外：国外开源（下载无墙）。",
+                "免费/付费：免费。只付模型调用费；用 Ollama 本地模型 = 0 元。",
+                "本地模型对接：能，首选。Ollama / LM Studio 一等公民：API Provider 选 Ollama，默认 http://localhost:11434。推荐 Qwen2.5-Coder 14B 或 gpt-oss:20b。",
+                "需要环境：VS Code 1.84+；本地用需 Ollama。Ollama 默认上下文只有 2048，要手动调大。",
+                "方法一（推荐）：点左边的“安装”，打开 VS Code 扩展市场，搜 Cline（saoudrizwan.claude-dev）装上，再在设置里选 Ollama。",
+                "方法二：自己打开 VS Code，去扩展市场搜 Cline。",
+                "验证：VS Code 里打开 Cline，选 Ollama 模型发一句话，能回话就是好了。"
+              ]
+            },
+            {
+              "id": "ag-uitars",
+              "name": "UI-TARS",
+              "desc": "【免费】唯一能看屏幕、点鼠标的 GUI Agent",
+              "check": "file:%LOCALAPPDATA%\\Programs\\UI-TARS\\UI-TARS.exe",
+              "winget": "",
+              "url": "https://github.com/bytedance/UI-TARS-desktop",
+              "price": "免费",
+              "pricing": "完全免费，无付费档（Apache 2.0 开源）。模型调用费另算；用本地模型 = 0 元。",
+              "why": "唯一能看屏幕、点鼠标的 GUI Agent：看屏幕截图理解界面、自己点按钮、填表单、操作 Office/VS Code/浏览器，不用 API 就能干活。",
+              "without": "不装就没法让 AI 直接操作电脑界面，只能手动点。",
+              "tutorial": [
+                "国内/国外：国内开源（字节跳动 + 清华合作）。",
+                "免费/付费：完全免费，无付费档。模型调用按供应商计费；本地部署 vLLM 不花钱。",
+                "本地模型对接：能。支持 vLLM 本地部署；本地算子模式数据不出设备。模型 UI-TARS-1.5、7B、72B。",
+                "需要环境：Node.js 18+；本地模型需 vLLM。",
+                "方法一（推荐）：点左边的“安装”，打开 GitHub 下 UI-TARS Desktop，装完按文档配模型。",
+                "方法二：自己打开浏览器，去 github.com/bytedance/UI-TARS-desktop。",
+                "注意：控制电脑有风险（提示词注入可能让它乱点），建议在虚拟机里跑；项目较新，文档不全、偶有 bug。",
+                "验证：打开 UI-TARS，让它打开记事本打一句话，能操作就是好了。"
+              ]
+            },
+            {
+              "id": "ag-workbuddy",
+              "name": "腾讯 WorkBuddy",
+              "desc": "【免费+付费】办公补位，Hy4 flash 限免到 12-31",
+              "check": "reg:WorkBuddy",
+              "winget": "",
+              "url": "https://workbuddy.tencent.com",
+              "price": "免费+付费",
+              "pricing": "免费的只是 Hy4 flash 一个模型，不是整个产品。Hy4 flash 限免至 2026-12-31 23:59（每日有额度上限，未公布具体数，用完扣积分）。图片/视频生成不走免费额度。2026-12-31 后 Hy4 flash 恢复积分计费（输入 0.5 元/百万、输出 2 元/百万）。",
+              "why": "办公场景的补位：桌面端直接改 Word/Excel/PPT、做表格、写文档，Hy4 flash 免费到 2026-12-31，还能接 TokenHub 的 100 万免费 Token 当模型源。",
+              "without": "不装就没法在桌面端直接让 AI 改 Office 文档。",
+              "tutorial": [
+                "国内/国外：国内（腾讯），国内直连。",
+                "免费/付费：免费+付费。免费的只是 Hy4 flash 一个模型；限免到 2026-12-31 23:59；每日额度上限官方未公布。",
+                "本地模型对接：未核实（Ollama 直连未确认）。可接自定义 OpenAI 兼容接口：设置→添加模型→供应商选腾讯云 TokenHub→Base URL 填 tokenhub.tencentmaas.com/v1。",
+                "需要环境：下载 WorkBuddy 桌面客户端（Windows/macOS）；登录腾讯云账号；不需要 Python/Node.js。",
+                "方法一（推荐）：点左边的“安装”，打开 WorkBuddy 官网，下 Windows 客户端，登录后就能用 Hy4 flash。",
+                "方法二：自己打开浏览器，去 workbuddy.tencent.com。",
+                "注意：限免只到 2026-12-31，之后恢复积分计费；免费的只是 Hy4 flash 一个模型。",
+                "验证：打开 WorkBuddy，让它改一个 Word 文档，能改就是好了。"
+              ]
+            },
+            {
+              "id": "ag-trae",
+              "name": "TRAE",
+              "desc": "【免费+付费】VS Code 内核的 AI 编程 IDE，开箱即用",
+              "check": "file:%LOCALAPPDATA%\\Programs\\TRAE\\TRAE.exe",
+              "winget": "",
+              "url": "https://www.trae.ai",
+              "price": "免费+付费",
+              "pricing": "免费额度口径有出入：2026-11 口径是每日签到 100 积分 + 每月登录 500 积分 + 新人 1500 积分；另有旧口径约 200 次对话/天。以 TRAE 客户端内显示为准。",
+              "why": "VS Code 内核的 AI 编程 IDE，开箱即用，不用配环境就能写代码。",
+              "without": "不装就没法开箱即用写代码，得自己配环境。",
+              "tutorial": [
+                "国内/国外：国内（字节），国内直连。",
+                "免费/付费：免费+付费。每日签到 100 积分 + 每月登录 500 积分 + 新人 1500 积分（以客户端内显示为准）。",
+                "本地模型对接：否。用字节自有模型（豆包 Pro 等）；第三方模型接入未证实已上线。",
+                "需要环境：下载 TRAE 客户端（Windows/Mac），登录账号即可；不需要 Python/Node.js。",
+                "方法一（推荐）：点左边的“安装”，打开 TRAE 官网，下 Windows 客户端，登录就能用。",
+                "方法二：自己打开浏览器，去 trae.ai。",
+                "注意：免费额度口径三个版本说法不一、不能接本地模型，重度用要看客户端内实际显示。",
+                "验证：打开 TRAE，新建一个项目让它写一段代码，能跑就是好了。"
+              ]
+            },
+            {
+              "id": "ag-copilot",
+              "name": "GitHub Copilot Free",
+              "desc": "【免费+付费】每月 2000 次代码补全，写代码最稳",
+              "check": "file:%USERPROFILE%\\.vscode\\extensions\\github.copilot",
+              "winget": "",
+              "url": "https://github.com/features/copilot",
+              "price": "免费+付费",
+              "pricing": "每月 2000 次代码补全 + 50 次聊天请求（含 Copilot Edits）；仅自动选模型。付费 Pro $10/月，Pro+ $70/月。",
+              "why": "写代码最稳的免费档：每月 2000 次补全够日常用，GitHub 官方出品、和 VS Code 深度集成。",
+              "without": "不装就没法在 VS Code 里免费自动补全代码。",
+              "tutorial": [
+                "国内/国外：国外（GitHub），国内访问需科学上网（部分功能）。",
+                "免费/付费：免费+付费。每月 2000 次补全 + 50 次聊天；Pro $10/月。",
+                "本地模型对接：否。用 GitHub 云端模型，不能接 Ollama。",
+                "需要环境：VS Code + GitHub 账号；在 VS Code 里装 Copilot 扩展并登录。",
+                "方法一（推荐）：点左边的“安装”，打开 VS Code 扩展市场，搜 GitHub Copilot 装上，登录 GitHub 账号。",
+                "方法二：自己打开 VS Code，去扩展市场搜 GitHub Copilot。",
+                "注意：聊天每月只有 50 次、不能接本地模型，重度用要上 Pro。",
+                "验证：VS Code 里写代码，能自动弹出补全建议就是好了。"
+              ]
+            },
+            {
+              "id": "ag-manus",
+              "name": "Manus",
+              "desc": "【免费+付费】云端全自动 Agent，给任务自己做完",
+              "check": "file:%LOCALAPPDATA%\\Programs\\Manus Studio\\Manus Studio.exe",
+              "winget": "",
+              "url": "https://manus.im",
+              "price": "免费+付费",
+              "pricing": "免费版每天 300 积分（每天 00:00 UTC 刷新，不累积），每月上限 1500 积分；新用户另送 1000 一次性积分；仅 Manus 2.0 Lite 模型；1 个并发任务。付费 Pro $20/月（4000 积分）起。",
+              "why": "全自动 Agent 的标杆：给任务就自己拆解、自己上网、自己做完（做表格、做 PPT、做调研报告），不用人盯着。",
+              "without": "不装就没法让 AI 全自动做完一个任务，得自己一步步盯着。",
+              "tutorial": [
+                "国内/国外：国内（Monica），国内直连。",
+                "免费/付费：免费+付费。每天 300 积分，每月上限 1500；新用户另送 1000 一次性积分；Pro $20/月。",
+                "本地模型对接：否。云端自有模型（Manus 1.6/2.0 系列），不能接 Ollama，不能换模型。",
+                "需要环境：浏览器打开 manus.im 就能用；另有 Manus Studio 桌面端；不需要 Python/Node.js。",
+                "方法一（推荐）：点左边的“安装”，打开 manus.im，注册账号就能用免费额度。",
+                "方法二：自己打开浏览器，去 manus.im。",
+                "注意：免费版每月只有 1500 积分、每天 300，不够天天用，且不能接本地模型。",
+                "验证：给它一个任务（比如做一份调研报告），它自己做完就是好了。"
+              ]
+            },
+            {
+              "id": "ag-claudecode",
+              "name": "Claude Code",
+              "desc": "【付费】Claude 写代码质量最高，Pro $20/月起",
+              "check": "cmd:claude --version",
+              "winget": "",
+              "url": "https://claude.com/product/claude-code",
+              "price": "付费",
+              "pricing": "不免费。CLI 免费装，但免费版聊天不包含 Claude Code。Pro $20/月（年付 $17/月）、Max $100/月、Ultra $200/月。API 按量：Opus 5.5 输入 $4/输出 $20、Sonnet 5.5 $2/$10 每百万 Token。",
+              "why": "Claude 模型写代码质量最高，终端里直接对话改代码。",
+              "without": "不装就没法用 Claude 最强的代码能力。",
+              "tutorial": [
+                "国内/国外：国外（Anthropic），国内访问需科学上网。",
+                "免费/付费：付费。Pro $20/月起；无免费额度。",
+                "本地模型对接：能（非官方支持）。Ollama 0.14+ 能模拟 Anthropic API；ollama launch claude；或设环境变量 ANTHROPIC_BASE_URL=http://localhost:11434。官方不支持本地模型，出问题官方不负责。",
+                "需要环境：Node.js（npm install -g @anthropic-ai/claude-code）；本地用需 Ollama 0.14+。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径，再用 winget 自动装 Node.js，然后命令行装 Claude Code，登录 Pro 账号。",
+                "方法二：自己打开浏览器，去 claude.com/product/claude-code 按文档装。",
+                "注意：不免费（Pro $20/月起），本地模型是非官方支持，出了问题官方不管。",
+                "验证：命令行输入 claude --version 能显示版本号，能对话改代码就是好了。"
+              ]
+            },
+            {
+              "id": "ag-windsurf",
+              "name": "Windsurf",
+              "desc": "【免费+付费】Tab 自动补全无限量",
+              "check": "file:%LOCALAPPDATA%\\Programs\\Windsurf\\Windsurf.exe",
+              "winget": "",
+              "url": "https://windsurf.com",
+              "price": "免费+付费",
+              "pricing": "轻量每日/每周额度（具体数官方未公布）+ 无限 Tab 自动补全。Pro $20/月（2026-03 从 $15 涨价）。旧资料里的 25 credits/月是改制前的数字，不要再用。",
+              "why": "Tab 自动补全无限量是最大卖点，写代码时补全不扣额度。",
+              "without": "不装就没法无限量自动补全代码。",
+              "tutorial": [
+                "国内/国外：国外（美国），国内访问需科学上网。",
+                "免费/付费：免费+付费。轻量每日/每周额度（具体数未公布）+ 无限 Tab 补全；Pro $20/月。",
+                "本地模型对接：未核实。Pro 支持自带 API Key，但 Ollama 直连未证实。",
+                "需要环境：下载 Windsurf 编辑器（VS Code 分叉，Windows/macOS/Linux），注册账号即可。",
+                "方法一（推荐）：点左边的“安装”，打开 Windsurf 官网，下 Windows 编辑器，注册就能用。",
+                "方法二：自己打开浏览器，去 windsurf.com。",
+                "注意：免费额度具体数官方不公布、不能确认接本地模型，Pro $20/月比 Cursor Plus $8/月贵。",
+                "验证：打开 Windsurf 写代码，Tab 能自动弹出补全就是好了。"
+              ]
+            },
+            {
+              "id": "ag-cursor",
+              "name": "Cursor（现名 Grok Build）",
+              "desc": "【免费+付费】AI 编程编辑器体验最顺，Plus $8/月起",
+              "check": "file:%LOCALAPPDATA%\\Programs\\Cursor\\Cursor.exe",
+              "winget": "",
+              "url": "https://cursor.com",
+              "price": "免费+付费",
+              "pricing": "2026-11-30 改名 Grok Build 后价格大改：Free $0（限量，具体数未公布；不能用第三方模型、不能加自己的 API Key）；Plus $8/月；Premium $30/月；Super $100/月；Ultra $200/月。旧价格 Pro $20/月已成 legacy，仅老用户保留。",
+              "why": "AI 编程编辑器里体验最顺的一档，Agent 模式 + 多模型切换 + 自动补全一体化。",
+              "without": "不装就没法用体验最顺的 AI 编程编辑器。",
+              "tutorial": [
+                "国内/国外：国外（美国），国内访问需科学上网。",
+                "免费/付费：免费+付费。Free $0（限量）；Plus $8/月起（2026-11-30 改名后新价格）。",
+                "本地模型对接：否。免费版不能加自己的 API Key；Premium 及以上可用第三方模型（按 API 价计费），但不能直接接 Ollama。",
+                "需要环境：下载 Cursor 编辑器（VS Code 分叉，Windows/macOS/Linux），注册账号即可。",
+                "方法一（推荐）：点左边的“安装”，打开 cursor.com，下 Windows 编辑器，注册就能用。",
+                "方法二：自己打开浏览器，去 cursor.com。",
+                "注意：2026-11-30 改名改价后免费版限制更多、不能接本地模型，价格还在变动，以官网为准。",
+                "验证：打开 Cursor，写代码能自动补全、Agent 能改代码就是好了。"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
