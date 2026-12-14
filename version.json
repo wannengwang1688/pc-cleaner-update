@@ -1,1 +1,1 @@
-{"notes":"更新助手内嵌进主程序，更新包只剩一个 exe；其余与 V3.3.55 一致","sha256":"b26e65a7f84d510850b415bd7080bcfac77c70e84b578f713cb837fcd98e7d79","url":"https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.56/-V3.3.56.zip","version":"V3.3.56"}
+{"notes": "安全修复版：远程数据去命令化、更新强制哈希校验、残留防误删隔离、系统优化/清理修复、视频下载器令牌鉴权。已通过 Windows 真机测试。", "sha256": "1b6c73707a0d6232b48c49e6160d02a51c044dc663d28bed36d66d918e26eb25", "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.57/-V3.3.57.zip", "version": "V3.3.57"}
