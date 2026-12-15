@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.63",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.63/-V3.3.63.zip",
-  "sha256": "e8570cc4d6c6df6b7dd96fc5170c1cf46fa4d2f8d11a8e5391377414b4b717de",
-  "notes": "离线装网卡驱动加运行中弹窗提示，完成后弹窗报结果"
+  "version": "V3.3.64",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.64/-V3.3.64.zip",
+  "sha256": "762259b1faca07e78549aad0229fdb0f05b3a6e73f9a7769efc364c43680cad1",
+  "notes": "离线装网卡驱动真实进度条，逐个驱动显示第几个/百分比/已用秒数"
 }
