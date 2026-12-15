@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.58",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.58/-V3.3.58.zip",
-  "sha256": "7133aa8418ae91b48df0f32219035ba205742f6d590aa4b42fc07d9c145adf04",
-  "notes": "更新下载改为真实进度（百分比、速度、预计剩余时间，可取消）；新增 Win11跳过微软账号卡片，点解压到U盘自动把 ventoy 文件夹放到 U 盘根目录，装系统跳过微软账号登录、自动建本地账号快速进桌面。"
+  "version": "V3.3.59",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.59/-V3.3.59.zip",
+  "sha256": "1680f1848508ceee58f892e4fdd7b52f87efe7e6a5f663f37c9f2f94e00229ec",
+  "notes": "驱动备份先选保存位置，强烈建议放 U 盘，选系统盘会警告重装会被清空；驱动恢复自动查找 U 盘和各盘的备份文件夹，新系统没网也能一键装回网卡驱动。"
 }
