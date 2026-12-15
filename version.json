@@ -1,1 +1,6 @@
-{"notes": "安全修复版：远程数据去命令化、更新强制哈希校验、残留防误删隔离、系统优化/清理修复、视频下载器令牌鉴权。已通过 Windows 真机测试。", "sha256": "1b6c73707a0d6232b48c49e6160d02a51c044dc663d28bed36d66d918e26eb25", "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.57/-V3.3.57.zip", "version": "V3.3.57"}
+{
+  "version": "V3.3.58",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.58/-V3.3.58.zip",
+  "sha256": "7133aa8418ae91b48df0f32219035ba205742f6d590aa4b42fc07d9c145adf04",
+  "notes": "更新下载改为真实进度（百分比、速度、预计剩余时间，可取消）；新增 Win11跳过微软账号卡片，点解压到U盘自动把 ventoy 文件夹放到 U 盘根目录，装系统跳过微软账号登录、自动建本地账号快速进桌面。"
+}
