@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.59",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.59/-V3.3.59.zip",
-  "sha256": "1680f1848508ceee58f892e4fdd7b52f87efe7e6a5f663f37c9f2f94e00229ec",
-  "notes": "驱动备份先选保存位置，强烈建议放 U 盘，选系统盘会警告重装会被清空；驱动恢复自动查找 U 盘和各盘的备份文件夹，新系统没网也能一键装回网卡驱动。"
+  "version": "V3.3.60",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.60/-V3.3.60.zip",
+  "sha256": "3b8d42a2f12841584111befa9cdfccf5eaa1794107e641cfb236e312850fd9c4",
+  "notes": "工具箱大升级：顶栏全局搜索、一键装机向导、装机前检查、系统信息导出、网络一键修复、Windows更新修复、打印机修复、蓝屏日志、屏幕/键盘/U盘测速等硬件小测试；内嵌离线有线网卡驱动，新系统没网也能装网卡驱动。"
 }
