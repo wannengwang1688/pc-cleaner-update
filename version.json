@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.67",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.67/-V3.3.67.zip",
-  "sha256": "9241d6b124f9bf3cbd9bce7be3af7763091df769983029aea5c087e7525f6fb7",
-  "notes": "离线装网卡驱动改诊断匹配验证（硬件ID匹配才装、装后扫描启用无线服务并验证网卡列表）"
+  "version": "V3.3.68",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.68/-V3.3.68.zip",
+  "sha256": "54182c84eb92ef84ebf2c9034950ee0b5a85aeac193f822a7b95e4de31dea2d3",
+  "notes": "工具箱全功能严谨化（等待加进度条、做完回查验证再报、修驱动备份/还原点/三项修复误报、向导步骤状态）"
 }
