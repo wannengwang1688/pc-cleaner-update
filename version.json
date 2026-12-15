@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.61",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.61/-V3.3.61.zip",
-  "sha256": "9f5b6f4b96b84519688330019b741b59b915624528b72de81c425331072408b8",
-  "notes": "新增工具箱「下载无线驱动包」：有网时一键把无线驱动全套包（136MB）下载到 U 盘并解压好，以后新系统没网时插 U 盘就能离线装无线网卡驱动。"
+  "version": "V3.3.62",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.62/-V3.3.62.zip",
+  "sha256": "e675e92f1802f0bd111c0bdb53e1bcc6921ccd7b8baa931db99faffb79ceff50",
+  "notes": "Ventoy 跳过微软账号模板更新：本地账号 lucky 改为无密码、密码永不过期，装完直接进桌面不用再输密码。"
 }
