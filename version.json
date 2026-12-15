@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.65",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.65/-V3.3.65.zip",
-  "sha256": "31fdbdab3ced729ae3ed33e38b35fca3481332564c27fc67f4c491f5f94abc64",
-  "notes": "HEVC 检测到包记录不再拦截安装，可强制重装"
+  "version": "V3.3.66",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.66/-V3.3.66.zip",
+  "sha256": "44a2266a19abbda1995cb78f9390dd8f936a11209cf14cd4e2e47245c0ef9e47",
+  "notes": "HEVC 改真检测（当前用户包状态Ok+安装目录+解码文件齐全才算装好）"
 }
