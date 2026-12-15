@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.64",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.64/-V3.3.64.zip",
-  "sha256": "762259b1faca07e78549aad0229fdb0f05b3a6e73f9a7769efc364c43680cad1",
-  "notes": "离线装网卡驱动真实进度条，逐个驱动显示第几个/百分比/已用秒数"
+  "version": "V3.3.65",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.65/-V3.3.65.zip",
+  "sha256": "31fdbdab3ced729ae3ed33e38b35fca3481332564c27fc67f4c491f5f94abc64",
+  "notes": "HEVC 检测到包记录不再拦截安装，可强制重装"
 }
