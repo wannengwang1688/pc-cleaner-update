@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.66",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.66/-V3.3.66.zip",
-  "sha256": "44a2266a19abbda1995cb78f9390dd8f936a11209cf14cd4e2e47245c0ef9e47",
-  "notes": "HEVC 改真检测（当前用户包状态Ok+安装目录+解码文件齐全才算装好）"
+  "version": "V3.3.67",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.67/-V3.3.67.zip",
+  "sha256": "9241d6b124f9bf3cbd9bce7be3af7763091df769983029aea5c087e7525f6fb7",
+  "notes": "离线装网卡驱动改诊断匹配验证（硬件ID匹配才装、装后扫描启用无线服务并验证网卡列表）"
 }
