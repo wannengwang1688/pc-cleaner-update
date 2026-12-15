@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.62",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.62/-V3.3.62.zip",
-  "sha256": "e675e92f1802f0bd111c0bdb53e1bcc6921ccd7b8baa931db99faffb79ceff50",
-  "notes": "Ventoy 跳过微软账号模板更新：本地账号 lucky 改为无密码、密码永不过期，装完直接进桌面不用再输密码。"
+  "version": "V3.3.63",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.63/-V3.3.63.zip",
+  "sha256": "e8570cc4d6c6df6b7dd96fc5170c1cf46fa4d2f8d11a8e5391377414b4b717de",
+  "notes": "离线装网卡驱动加运行中弹窗提示，完成后弹窗报结果"
 }
