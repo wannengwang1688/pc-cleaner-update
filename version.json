@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.68",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.68/-V3.3.68.zip",
-  "sha256": "54182c84eb92ef84ebf2c9034950ee0b5a85aeac193f822a7b95e4de31dea2d3",
-  "notes": "工具箱全功能严谨化（等待加进度条、做完回查验证再报、修驱动备份/还原点/三项修复误报、向导步骤状态）"
+  "version": "V3.3.69",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.69/-V3.3.69.zip",
+  "sha256": "2b66d92d7fd526e71fddcba4d84a29c7cadf20cb43f5677c7b7e37fa8275e176",
+  "notes": "全程序审计修复20条，真点击测试逐项全过"
 }
