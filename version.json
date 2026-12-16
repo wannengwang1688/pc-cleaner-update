@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.70",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.70/-V3.3.70.zip",
-  "sha256": "3eb9a57e6fdc3ca0e8432b12213d1370c815499be46571295672b6db38f05254",
-  "notes": "新手改造：首页体检条、绿色大按钮整合弹窗（体检/全自动一键装机/逐步/按用途选软件）、按钮改人话。真点击测试全量 PASS52 FAIL0。"
+  "version": "V3.3.71",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.71/-V3.3.71.zip",
+  "sha256": "0785a5f09536dae78fc1a1d8b42de6b9b2a266d6f8837bafbab34db5389e01a9",
+  "notes": "新手弹窗状态识别修复：步骤按真实检测显示已装好/待装，已装软件标已装不勾选，全自动跳过已装步。"
 }
