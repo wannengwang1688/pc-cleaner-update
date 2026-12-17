@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.75",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.75/-V3.3.75.zip",
-  "sha256": "d02905650a26ca7fd1322bb579359ceb5bfbe1279d62f307bffa873fc4e10ba6",
-  "notes": "应用安装加取消、改官网直链下载不用微软商店、微信双开修复新版路径"
+  "version": "V3.3.76",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.76/-V3.3.76.zip",
+  "sha256": "4e48dce50c64aeb78980dc3ad82396839a443a684c25f67663d9f3d46ff8300f",
+  "notes": "装机助手五分支改官网下载，不用微软商店/winget"
 }
