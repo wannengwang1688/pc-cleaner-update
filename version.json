@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.71",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.71/-V3.3.71.zip",
-  "sha256": "0785a5f09536dae78fc1a1d8b42de6b9b2a266d6f8837bafbab34db5389e01a9",
-  "notes": "新手弹窗状态识别修复：步骤按真实检测显示已装好/待装，已装软件标已装不勾选，全自动跳过已装步。"
+  "version": "V3.3.73",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.73/-V3.3.73.zip",
+  "sha256": "6bf7d043ead788abfd5e32e4cc1df96df1d1db80c59d8e5b5b33461f48c7ed31",
+  "notes": "照片视频转换；网卡自动修复；运行库官方直链；Ventoy更新；布局修复"
 }
