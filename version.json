@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.73",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.73/-V3.3.73.zip",
-  "sha256": "6bf7d043ead788abfd5e32e4cc1df96df1d1db80c59d8e5b5b33461f48c7ed31",
-  "notes": "照片视频转换；网卡自动修复；运行库官方直链；Ventoy更新；布局修复"
+  "version": "V3.3.74",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.74/-V3.3.74.zip",
+  "sha256": "387997350adfbc4f9ef07be27fa871bed796892add64163fdcc2b8fe22fbdc89",
+  "notes": "修复运行库误报、没winget自动装、装应用不拦截"
 }
