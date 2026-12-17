@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-18",
   "branches": [
     {
       "name": "游戏",
@@ -21,7 +21,8 @@
             "验证：再打开之前报错缺 DLL 的游戏，能进了就是好了。"
           ],
           "price": "免费",
-          "pricing": "完全免费；微软常用运行库和 DirectX 修复都是免费工具，蓝奏云一键包也是免费下载。"
+          "pricing": "完全免费；微软常用运行库和 DirectX 修复都是免费工具，蓝奏云一键包也是免费下载。",
+          "download": ""
         },
         {
           "id": "directx-repair",
@@ -39,7 +40,8 @@
             "注意：这是作者 vbcom 原贴（CSDN），是这个工具的官方发布页，不是第三方转载。"
           ],
           "price": "免费",
-          "pricing": "免费，无内购。"
+          "pricing": "免费，无内购。",
+          "download": ""
         },
         {
           "id": "whitescreen",
@@ -59,61 +61,65 @@
             "注意：这个工具没有官网，只有蓝奏云这一个来源，作者随时可能下架，链接打不开就是没了，没有替代品。"
           ],
           "price": "免费",
-          "pricing": "完全免费；这是 XBGAME 发的专用修复小工具，免费下载。"
+          "pricing": "完全免费；这是 XBGAME 发的专用修复小工具，免费下载。",
+          "download": ""
         },
         {
           "id": "steam",
           "name": "Steam",
           "desc": "PC 游戏平台",
           "check": "reg:steam",
-          "winget": "Valve.Steam",
+          "winget": "",
           "url": "https://store.steampowered.com/about/",
           "why": "Steam 是最大的 PC 游戏平台，不装它就玩不了 Steam 上的游戏，也领不了免费游戏和打折。",
           "without": "只能玩网页小游戏，大作、联机都玩不了；别人送你的 Steam 游戏也装不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 store.steampowered.com 下安装包，一路 Next。",
             "验证：开始菜单找到 Steam，打开能登录就是好了。",
             "装完先去商店领免费游戏，再下你想玩的游戏。"
           ],
           "price": "免费",
-          "pricing": "平台本身免费，下载、注册、领免费游戏都不花钱；游戏要另外买，打折时很便宜。"
+          "pricing": "平台本身免费，下载、注册、领免费游戏都不花钱；游戏要另外买，打折时很便宜。",
+          "download": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe"
         },
         {
           "id": "vcredist",
           "name": "微软常用运行库",
           "desc": "VC++ 运行库，游戏必备",
           "check": "reg:Microsoft Visual C++ 2015-2022",
-          "winget": "Microsoft.VCRedist.2015+.x64",
+          "winget": "",
           "url": "https://www.ghxi.com/yxkhj.html",
           "why": "很多游戏启动要 VC++ 运行库，装了游戏才能打开。",
           "without": "游戏打不开，报错“缺失 msvcp140.dll / vcruntime140.dll”。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从微软官网下载 64位+32位两套运行库并自动装好、回查（不用微软商店/winget）。",
             "方法二：自己打开浏览器，去 www.ghxi.com 下安装包，一路 Next。",
             "验证：再打开之前报错的游戏，能进了就是好了。",
             "注意：这是运行库合集，装完不用打开，游戏自己会调用。"
           ],
           "price": "免费",
-          "pricing": "完全免费；微软 VC++ 运行库是免费的，合集包也是免费下载。"
+          "pricing": "完全免费；微软 VC++ 运行库是免费的，合集包也是免费下载。",
+          "download": "https://aka.ms/vs/17/release/vc_redist.x64.exe|https://aka.ms/vs/17/release/vc_redist.x86.exe"
         },
         {
           "id": "epic",
           "name": "EPIC 游戏商城",
           "desc": "每周领免费游戏",
           "check": "reg:epic games launcher",
-          "winget": "EpicGames.EpicGamesLauncher",
+          "winget": "",
           "url": "https://store.epicgames.com/en-US/download",
           "why": "Epic 每周送免费游戏，不装领不到，还有不少独占大作。",
           "without": "领不到 Epic 的免费游戏和独占。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 store.epicgames.com 下安装包，一路 Next。",
             "验证：打开 Epic，登录账号，商店里能看到本周免费游戏就是好了。",
             "每周记得去领一次免费游戏，不领就过期了。"
           ],
           "price": "免费",
-          "pricing": "平台本身免费，每周领一款免费游戏；游戏要另外买。"
+          "pricing": "平台本身免费，每周领一款免费游戏；游戏要另外买。",
+          "download": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi"
         },
         {
           "id": "leigod",
@@ -133,7 +139,8 @@
             "注意：雷神按分钟计费，不玩记得点停止，免得一直扣时间。"
           ],
           "price": "付费",
-          "pricing": "按分钟计费，用多少扣多少；新用户可用邀请码兑免费时长（工具里雷神详情有说明，邀请码待补充）。不玩记得点停止，免得一直扣时间。"
+          "pricing": "按分钟计费，用多少扣多少；新用户可用邀请码兑免费时长（工具里雷神详情有说明，邀请码待补充）。不玩记得点停止，免得一直扣时间。",
+          "download": ""
         },
         {
           "id": "gamepp",
@@ -152,7 +159,8 @@
             "验证：进游戏后角落能看到帧数、温度就是好了。"
           ],
           "price": "免费+付费",
-          "pricing": "基础版免费，看帧数、温度够用；专业版付费，解锁更多监控和高级功能。日常用免费版就行。"
+          "pricing": "基础版免费，看帧数、温度够用；专业版付费，解锁更多监控和高级功能。日常用免费版就行。",
+          "download": ""
         }
       ]
     },
@@ -164,18 +172,19 @@
           "name": "OBS Studio",
           "desc": "免费开源直播推流",
           "check": "reg:OBS Studio",
-          "winget": "OBSProject.OBSStudio",
+          "winget": "",
           "url": "https://obsproject.com/download",
           "why": "没有 OBS 就没法把游戏画面、摄像头推到直播平台，这是最常用的免费推流软件。",
           "without": "开不了播，只能用平台自带的有局限的工具。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 obsproject.com 下安装包，一路 Next。",
             "装完打开 OBS，按自动配置向导走，填直播平台的推流地址和推流码。",
             "验证：点“开始推流”，直播平台后台能看到画面就是好了。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源软件，无水印、无时长限制。"
+          "pricing": "完全免费，开源软件，无水印、无时长限制。",
+          "download": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-33.0.3-Windows-x64-Installer.exe"
         },
         {
           "id": "douyinlive",
@@ -195,7 +204,8 @@
             "注意：开播要先满足抖音的开播条件，具体以客户端提示为准。"
           ],
           "price": "免费",
-          "pricing": "完全免费；抖音官方工具，不收钱。"
+          "pricing": "完全免费；抖音官方工具，不收钱。",
+          "download": ""
         },
         {
           "id": "bililive",
@@ -214,7 +224,8 @@
             "验证：打开你的 B 站直播间，能看到画面就是好了。"
           ],
           "price": "免费",
-          "pricing": "完全免费；B 站官方工具，不收钱。"
+          "pricing": "完全免费；B 站官方工具，不收钱。",
+          "download": ""
         },
         {
           "id": "kuaishou",
@@ -234,7 +245,8 @@
             "打开后用快手账号扫码登录，配置画面和声音，点开播。",
             "验证：手机打开快手，进你的直播间能看到画面就是好了。",
             "注意：开播要先在快手 App 里实名认证并申请直播权限，具体以客户端提示为准。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "vmix",
@@ -254,7 +266,8 @@
             "装完打开 vMix，添加摄像头/画面源，设置推流地址和推流码。",
             "验证：能切换机位、推流到直播平台就是好了。",
             "注意：试用 60 天后要买 Basic HD（$60 一次性）才能继续用；如果只是单机位简单开播，免费的 OBS 就够了，不用买 vMix。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "streamlabs",
@@ -275,7 +288,8 @@
             "在左侧找提醒（Alerts）和挂件（Widgets），打开弹幕提醒、礼物特效，按自己喜好调样式。",
             "验证：开播后弹幕、礼物提醒能正常显示就是好了。",
             "注意：免费版够用，Ultra 是按月付费，不用可以不买；如果只要最基础的推流，免费的 OBS 也行，Streamlabs 胜在控场和互动开箱即用。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "windchime",
@@ -297,7 +311,8 @@
             "开播后点“拆下一封”在私人屏幕拆信，确认安全点“确认并直接上屏”，恶意来信点“跳过拒绝”或“拒收并拉黑”；直播中按 Ctrl + Shift + H 一键清屏。",
             "验证：OBS 画面里能看到风铃的播控内容、能拆信上屏就是好了。",
             "注意：这是一个控场工具，不是推流工具，推流还是走 OBS 或直播伴侣；它只管互动和上屏内容。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "bili-obs-plugin",
@@ -318,7 +333,8 @@
             "在面板里填标题、选分区，点“开始直播”，把推流地址和推流码复制到 OBS 设置里；要停播在面板点“停止直播”。",
             "注意：OBS 里的“停止串流”不会结束 B站直播，停播要在面板里点；插件只支持单账号。",
             "验证：能在 OBS 里看到 B站直播面板、扫码登录成功、能开播就是好了。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "streamcap",
@@ -340,7 +356,8 @@
             "开播自动录：开启“循环监控”，主播一开播就自动开始录；也可以设定时任务，只在指定时间段检查。",
             "验证：主播开播后，StreamCap 自动开始录制，录完在保存路径能看到 mp4 文件就是好了。",
             "注意：录制结束后别马上打开文件，要等它自动转码完；初次启动慢是正常的，等一会就行。"
-          ]
+          ],
+          "download": ""
         },
         {
           "id": "mp3directcut",
@@ -360,7 +377,8 @@
             "把 MP3 拖进去，用鼠标选中要保留或要删掉的一段，点剪切/复制/粘贴，调好淡入淡出，保存。",
             "验证：切完导出，打开听一下，音质没变、要的部分都在就是好了。",
             "注意：它只切 MP3 和 AAC，不切 WAV/FLAC；要剪其他格式用 Audacity。切 MP3 时它不重新编码，所以音质无损、速度也快。"
-          ]
+          ],
+          "download": ""
         }
       ]
     },
@@ -372,12 +390,12 @@
           "name": "剪映",
           "desc": "最容易上手的免费剪辑",
           "check": "reg:剪映",
-          "winget": "ByteDance.CapCut",
+          "winget": "",
           "url": "https://www.capcut.cn/",
           "why": "最容易上手的免费剪辑软件，模板多，剪短视频最快。",
           "without": "剪视频要去学更复杂的 PR/达芬奇，上手慢。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
             "方法二：自己打开浏览器，去 www.capcut.cn 下安装包，一路 Next。",
             "打开 capcut.cn，下 Windows 版安装包，一路 Next。",
             "打开剪映，点“开始创作”，导入视频就能剪。",
@@ -385,25 +403,27 @@
             "剪短视频、发抖音快手，剪映够用了。"
           ],
           "price": "免费+付费",
-          "pricing": "基础剪辑免费；VIP 付费，解锁高级模板、特效、素材。剪短视频免费版够用。"
+          "pricing": "基础剪辑免费；VIP 付费，解锁高级模板、特效、素材。剪短视频免费版够用。",
+          "download": ""
         },
         {
           "id": "davinci",
           "name": "达芬奇",
           "desc": "免费专业调色剪辑",
           "check": "reg:DaVinci Resolve",
-          "winget": "BlackmagicDesign.DaVinciResolve",
+          "winget": "",
           "url": "https://www.blackmagicdesign.com/products/davinciresolve",
           "why": "免费的专业调色剪辑软件，4K、大项目都扛得住，调色是行业标准。",
           "without": "调色、剪 4K 只能用收费软件或剪映，效果和效率都差一截。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
             "方法二：自己打开浏览器，去 www.blackmagicdesign.com 下安装包，一路 Next。",
             "验证：打开达芬奇，能新建项目、导入 4K 视频就是好了。",
             "注意：达芬奇吃显卡和内存，4K 剪辑建议 32G 内存起步。"
           ],
           "price": "免费+付费",
-          "pricing": "免费版功能已经很全，调色、剪 4K 都能做；Studio 付费版 $295 一次性，解锁更多特效和团队协作。普通剪辑免费版够用。"
+          "pricing": "免费版功能已经很全，调色、剪 4K 都能做；Studio 付费版 $295 一次性，解锁更多特效和团队协作。普通剪辑免费版够用。",
+          "download": ""
         },
         {
           "id": "premiere",
@@ -422,43 +442,46 @@
             "验证：打开 PR，能新建项目、导入视频就是好了。"
           ],
           "price": "付费",
-          "pricing": "订阅付费，新用户一般有 7 天免费试用；之后按月付费，具体价格以 Adobe 官网为准。"
+          "pricing": "订阅付费，新用户一般有 7 天免费试用；之后按月付费，具体价格以 Adobe 官网为准。",
+          "download": ""
         },
         {
           "id": "ffmpeg",
           "name": "FFmpeg",
           "desc": "音视频转码必备",
           "check": "cmd:ffmpeg -version",
-          "winget": "Gyan.FFmpeg",
+          "winget": "",
           "url": "https://ffmpeg.org/download.html",
           "why": "转格式、压视频、提取音频都要它，很多剪辑工具底层都靠它。",
           "without": "转不了格式，视频处理工具很多都依赖它，缺了会报错。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
             "验证：新开 cmd 输入 ffmpeg -version，能显示版本就是好了。",
             "常用：转格式 ffmpeg -i 输入.mp4 输出.mp3；压视频 ffmpeg -i 输入.mp4 -c:v libx264 输出.mp4。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源软件。"
+          "pricing": "完全免费，开源软件。",
+          "download": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
         },
         {
           "id": "potplayer",
           "name": "PotPlayer",
           "desc": "万能视频播放器",
           "check": "reg:PotPlayer",
-          "winget": "Daum.PotPlayer",
+          "winget": "",
           "url": "https://potplayer.tv/",
           "why": "万能播放器，什么格式都能放，看素材、检查成片方便。",
           "without": "系统自带播放器很多格式放不了，看素材要来回转格式。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 potplayer.tv 下安装包，一路 Next。",
             "打开 potplayer.tv，下安装包，一路 Next。",
             "验证：右键一个视频，选 PotPlayer 打开，能正常播就是好了。"
           ],
           "price": "免费",
-          "pricing": "完全免费。"
+          "pricing": "完全免费。",
+          "download": "https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe"
         }
       ]
     },
@@ -470,18 +493,19 @@
           "name": "Python",
           "desc": "编程语言，AI、数据分析必备",
           "check": "cmd:python --version",
-          "winget": "Python.Python.3.12",
+          "winget": "",
           "url": "https://www.python.org/downloads/",
           "why": "写代码、跑 AI、数据分析都要 Python，没有它很多程序跑不起来。",
           "without": "Python 程序打不开，AI 工具、脚本都用不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
             "验证：新开一个 cmd，输入 python --version，能显示版本号就是装好了。",
             "如果提示“不是内部命令”：说明没加 PATH，卸载重装并勾选 Add to PATH，或手动把 Python 安装目录加到系统环境变量 Path 里。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe"
         },
         {
           "id": "pip",
@@ -501,42 +525,45 @@
             "国内加速：pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple（清华源）。"
           ],
           "price": "免费",
-          "pricing": "完全免费，跟着 Python 一起装。"
+          "pricing": "完全免费，跟着 Python 一起装。",
+          "download": ""
         },
         {
           "id": "uv",
           "name": "uv",
           "desc": "新一代 Python 包管理，快很多",
           "check": "cmd:uv --version",
-          "winget": "astral-sh.uv",
+          "winget": "",
           "url": "https://docs.astral.sh/uv/",
           "why": "比 pip 快很多的包管理工具，还能直接管理 Python 版本。",
           "without": "用 pip 也行，就是慢，装大项目等很久。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 docs.astral.sh 下安装包，一路 Next。",
             "验证：新开终端输入 uv --version。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://github.com/astral-sh/uv/releases/latest/download/uv-x86_64-pc-windows-msvc.zip"
         },
         {
           "id": "nodejs",
           "name": "Node.js",
           "desc": "JS 运行环境，前端、后端都用",
           "check": "cmd:node --version",
-          "winget": "OpenJS.NodeJS.LTS",
+          "winget": "",
           "url": "https://nodejs.org/",
           "why": "前端开发、跑 JS 程序都要 Node，没有它前端项目跑不起来。",
           "without": "前端项目跑不起来，npm 这些也用不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 nodejs.org 下安装包，一路 Next。",
             "验证：新开 cmd 输入 node --version 和 npm --version，两个都有版本号就是好了。",
             "如果提示不是内部命令：重装时确认勾选了 Add to PATH，或手动把 Node 安装目录加到 Path。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi"
         },
         {
           "id": "npm",
@@ -555,91 +582,96 @@
             "国内加速：npm config set registry https://registry.npmmirror.com（淘宝镜像）。"
           ],
           "price": "免费",
-          "pricing": "完全免费，跟着 Node.js 一起装。"
+          "pricing": "完全免费，跟着 Node.js 一起装。",
+          "download": ""
         },
         {
           "id": "pnpm",
           "name": "pnpm",
           "desc": "省磁盘的 Node 包管理器",
           "check": "cmd:pnpm --version",
-          "winget": "pnpm.pnpm",
+          "winget": "",
           "url": "https://pnpm.io/installation",
           "why": "比 npm 省磁盘、装得快，大项目尤其明显。",
           "without": "用 npm 也行，就是占地方、装得慢。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 pnpm.io 下安装包，一路 Next。",
             "前置：先装好 Node.js。",
             "方法三：管理员 PowerShell 输入 iwr https://get.pnpm.io/install.ps1 -useb | iex。",
             "验证：新开 cmd 输入 pnpm --version。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://github.com/pnpm/pnpm/releases/latest/download/pnpm-win32-x64.zip"
         },
         {
           "id": "yarn",
           "name": "yarn",
           "desc": "Node 包管理器，老牌稳定",
           "check": "cmd:yarn --version",
-          "winget": "Yarn.Yarn",
+          "winget": "",
           "url": "https://yarnpkg.com/getting-started/install",
           "why": "老牌包管理器，很多老项目指定用它。",
           "without": "用 npm 也行，但有些项目指定 yarn，不装跑不起来。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 yarnpkg.com 下安装包，一路 Next。",
             "前置：先装好 Node.js。",
             "验证：新开 cmd 输入 yarn --version。",
             "注意：新版 Yarn（2/3/4 代）要用 corepack enable 开启，装完 Node 后在 cmd 输入 corepack enable 再 yarn --version。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://classic.yarnpkg.com/latest.msi"
         },
         {
           "id": "bun",
           "name": "bun",
           "desc": "新一代 JS 运行时，启动很快",
           "check": "cmd:bun --version",
-          "winget": "Oven-sh.Bun",
+          "winget": "",
           "url": "https://bun.sh/docs/installation",
           "why": "新一代 JS 运行时，启动和安装都比 Node 快。",
           "without": "用 Node 也行，就是慢一点。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 bun.sh 下安装包，一路 Next。",
             "验证：新开终端输入 bun --version。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip"
         },
         {
           "id": "deno",
           "name": "deno",
           "desc": "自带 TS 的 JS 运行时",
           "check": "cmd:deno --version",
-          "winget": "DenoLand.Deno",
+          "winget": "",
           "url": "https://docs.deno.com/runtime/getting_started/installation/",
           "why": "自带 TypeScript 支持和格式化、测试工具，不用再装一堆插件。",
           "without": "用 Node + 配 TS 也行，就是麻烦。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 docs.deno.com 下安装包，一路 Next。",
             "验证：新开终端输入 deno --version。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip"
         },
         {
           "id": "ollama",
           "name": "Ollama",
           "desc": "本地跑大模型（AI 对话）",
           "check": "cmd:ollama --version",
-          "winget": "Ollama.Ollama",
+          "winget": "",
           "url": "https://ollama.com/download",
           "why": "本地跑大模型，不用联网、不用花钱调 API。",
           "without": "只能用网页版 AI，本地跑不了模型。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
             "验证：新开 cmd 输入 ollama --version；再输入 ollama list 看已下载的模型。",
             "下模型：ollama pull llama3.1（第一次下载要几 GB，看网速等一会）。",
@@ -647,188 +679,199 @@
             "注意：模型文件默认存在 C 盘用户目录，C 盘不够可以改环境变量 OLLAMA_MODELS 换位置。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+          "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。",
+          "download": "https://ollama.com/download/OllamaSetup.exe"
         },
         {
           "id": "powershell7",
           "name": "PowerShell 7",
           "desc": "新版命令行（pwsh，比 5.1 新）",
           "check": "cmd:pwsh --version",
-          "winget": "Microsoft.PowerShell",
+          "winget": "",
           "url": "https://learn.microsoft.com/powershell/",
           "why": "新版命令行，命令更多、更好用，很多新脚本都要求 7。",
           "without": "用自带的 5.1 也行，但有些新脚本要 7 才能跑。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
             "方法二：自己打开浏览器，去 learn.microsoft.com 下安装包，一路 Next。",
             "Windows 自带的是 PowerShell 5.1（蓝色窗口），新版是 PowerShell 7（黑色窗口，命令是 pwsh）。",
             "验证：新开终端输入 pwsh --version，显示 7.x 就是好了；输入 $PSVersionTable.PSVersion 也能看版本。"
           ],
           "price": "免费",
-          "pricing": "完全免费，微软官方。"
+          "pricing": "完全免费，微软官方。",
+          "download": ""
         },
         {
           "id": "git",
           "name": "Git",
           "desc": "代码版本管理，必装",
           "check": "cmd:git --version",
-          "winget": "Git.Git",
+          "winget": "",
           "url": "https://git-scm.com/download/win",
           "why": "下代码、管理代码版本都要 Git，没有它下不了 GitHub 的代码。",
           "without": "下不了 GitHub 的代码，也没法做版本管理。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
             "方法二：自己打开浏览器，去 git-scm.com 下安装包，一路 Next。",
             "验证：新开 cmd 输入 git --version。",
             "配身份：git config --global user.name \"你的名字\"，git config --global user.email \"你的邮箱\"。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": ""
         },
         {
           "id": "vscode",
           "name": "VS Code",
           "desc": "免费代码编辑器，最常用",
           "check": "cmd:code --version",
-          "winget": "Microsoft.VisualStudioCode",
+          "winget": "",
           "url": "https://code.visualstudio.com/",
           "why": "写代码最常用的免费编辑器，有提示、有插件，效率高。",
           "without": "用记事本写代码也行，但没提示、没插件，效率低。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 code.visualstudio.com 下安装包，一路 Next。",
             "验证：新开 cmd 输入 code --version；或直接在开始菜单打开 VS Code。",
             "装完建议在扩展里搜 Python、Prettier、Chinese 这些常用插件。"
           ],
           "price": "免费",
-          "pricing": "完全免费，微软官方。"
+          "pricing": "完全免费，微软官方。",
+          "download": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user"
         },
         {
           "id": "dotnet",
           "name": ".NET SDK",
           "desc": "微软开发平台，编译 C# 程序",
           "check": "cmd:dotnet --version",
-          "winget": "Microsoft.DotNet.SDK.8",
+          "winget": "",
           "url": "https://dotnet.microsoft.com/download",
           "why": "编译 C# 程序要它，没有它 C# 程序编不了。",
           "without": "C# 程序编不了，只能运行别人编好的。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 dotnet.microsoft.com 下安装包，一路 Next。",
             "验证：新开 cmd 输入 dotnet --version。",
             "注意：SDK 是开发用的，Runtime 是只运行用的；要编译程序装 SDK。"
           ],
           "price": "免费",
-          "pricing": "完全免费，微软官方。"
+          "pricing": "完全免费，微软官方。",
+          "download": "https://aka.ms/dotnet/8.0/dotnet-sdk-win-x64.exe"
         },
         {
           "id": "java",
           "name": "Java JDK",
           "desc": "Java 开发包，编译 Java 程序",
           "check": "cmd:java --version",
-          "winget": "Microsoft.OpenJDK.21",
+          "winget": "",
           "url": "https://learn.microsoft.com/java/openjdk/download",
           "why": "编译 Java 程序要它，没有它 Java 程序编不了。",
           "without": "Java 程序编不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 learn.microsoft.com 下安装包，一路 Next。",
             "验证：新开 cmd 输入 java --version 和 javac --version。",
             "注意：只装 JRE 只能运行，编译要装 JDK；这里装的是 JDK。"
           ],
           "price": "免费",
-          "pricing": "完全免费，微软 OpenJDK。"
+          "pricing": "完全免费，微软 OpenJDK。",
+          "download": "https://aka.ms/download-jdk/microsoft-jdk-21-windows-x64.msi"
         },
         {
           "id": "go",
           "name": "Go",
           "desc": "谷歌开发语言，编译快",
           "check": "cmd:go version",
-          "winget": "GoLang.Go",
+          "winget": "",
           "url": "https://go.dev/dl/",
           "why": "编 Go 程序要它，Go 编译快、部署方便。",
           "without": "Go 程序编不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 go.dev 下安装包，一路 Next。",
             "验证：新开 cmd 输入 go version。",
             "Go 的包默认下到用户目录，国内用代理：go env -w GOPROXY=https://goproxy.cn,direct。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://go.dev/dl/go1.27.5.windows-amd64.msi"
         },
         {
           "id": "rust",
           "name": "Rust",
           "desc": "系统级语言，性能好",
           "check": "cmd:rustc --version",
-          "winget": "Rustlang.Rustup",
+          "winget": "",
           "url": "https://www.rust-lang.org/tools/install",
           "why": "编 Rust 程序要它，Rust 性能好、内存安全。",
           "without": "Rust 程序编不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 www.rust-lang.org 下安装包，一路 Next。",
             "验证：新开 cmd 输入 rustc --version 和 cargo --version。",
             "注意：Rust 装完要新开终端才生效；编译时如果提示缺链接器，装一下 Visual Studio 生成工具（C++ 桌面开发）。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": "https://win.rustup.rs/x86_64"
         },
         {
           "id": "docker",
           "name": "Docker",
           "desc": "容器，部署、隔离环境用",
           "check": "cmd:docker --version",
-          "winget": "Docker.DockerDesktop",
+          "winget": "",
           "url": "https://www.docker.com/products/docker-desktop/",
           "why": "跑容器、部署、隔离环境，别人配好的环境拉下来就能跑。",
           "without": "部署要手动配环境，容易出“在我电脑上能跑”的问题。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 www.docker.com 下安装包，一路 Next。",
             "前置：要开 Hyper-V 或 WSL 2，Win10 家庭版要先装 WSL 2；安装时会提示重启。",
             "验证：装完打开 Docker Desktop，等右下角变绿，再在 cmd 输入 docker --version 和 docker run hello-world。",
             "注意：Docker Desktop 个人免费，公司大团队用要看授权。"
           ],
           "price": "免费",
-          "pricing": "个人免费；公司大团队用要看授权。"
+          "pricing": "个人免费；公司大团队用要看授权。",
+          "download": "https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe"
         },
         {
           "id": "ffmpeg2",
           "name": "FFmpeg",
           "desc": "音视频转码、剪辑必备",
           "check": "cmd:ffmpeg -version",
-          "winget": "Gyan.FFmpeg",
+          "winget": "",
           "url": "https://ffmpeg.org/download.html",
           "why": "音视频转码、剪辑、处理都要它，很多工具底层都靠它。",
           "without": "转不了格式，视频处理工具很多都依赖它，缺了会报错。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
             "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
             "验证：新开 cmd 输入 ffmpeg -version。",
             "常用：转格式 ffmpeg -i 输入.mp4 输出.mp3；压视频 ffmpeg -i 输入.mp4 -c:v libx264 输出.mp4。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源软件。"
+          "pricing": "完全免费，开源软件。",
+          "download": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
         },
         {
           "id": "cmake",
           "name": "CMake",
           "desc": "C/C++ 构建工具",
           "check": "cmd:cmake --version",
-          "winget": "Kitware.CMake",
+          "winget": "",
           "url": "https://cmake.org/download/",
           "why": "编 C/C++ 项目要它，没有它 C/C++ 项目编不了。",
           "without": "C/C++ 项目编不了。",
           "tutorial": [
-            "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+            "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
             "方法二：自己打开浏览器，去 cmake.org 下安装包，一路 Next。",
             "验证：新开 cmd 输入 cmake --version。",
             "注意：CMake 是构建工具，编译 C/C++ 项目用的，常配合 Visual Studio 生成工具一起装。"
           ],
           "price": "免费",
-          "pricing": "完全免费，开源。"
+          "pricing": "完全免费，开源。",
+          "download": ""
         }
       ]
     },
@@ -843,34 +886,36 @@
               "name": "Python",
               "desc": "ComfyUI、AI 视频工具都要它",
               "check": "cmd:python --version",
-              "winget": "Python.Python.3.12",
+              "winget": "",
               "url": "https://www.python.org/downloads/",
               "why": "ComfyUI、AI 视频工具都是 Python 写的，没它跑不起来。",
               "without": "ComfyUI 这些都装不了。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 python --version，能显示版本号就是好了。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源。"
+              "pricing": "完全免费，开源。",
+              "download": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe"
             },
             {
               "id": "git",
               "name": "Git",
               "desc": "下 ComfyUI、AI 项目代码",
               "check": "cmd:git --version",
-              "winget": "Git.Git",
+              "winget": "",
               "url": "https://git-scm.com/download/win",
               "why": "下 ComfyUI、AI 模型代码都要 Git，没有它下不了。",
               "without": "下不了 ComfyUI 和各种 AI 项目。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
                 "方法二：自己打开浏览器，去 git-scm.com 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 git --version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源。"
+              "pricing": "完全免费，开源。",
+              "download": ""
             },
             {
               "id": "comfyui",
@@ -889,41 +934,44 @@
                 "注意：第一次跑要下模型，模型文件放 ComfyUI\\models\\checkpoints 里面；显卡最好 8G 显存以上。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源；模型有免费的也有付费的，基础模型免费够用。"
+              "pricing": "完全免费，开源；模型有免费的也有付费的，基础模型免费够用。",
+              "download": ""
             },
             {
               "id": "ffmpeg",
               "name": "FFmpeg",
               "desc": "AI 视频转码、合成必备",
               "check": "cmd:ffmpeg -version",
-              "winget": "Gyan.FFmpeg",
+              "winget": "",
               "url": "https://ffmpeg.org/download.html",
               "why": "AI 生成的视频要转码、合成、加声音，都要 FFmpeg。",
               "without": "生成的视频处理不了，合成、转格式都做不了。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 ffmpeg -version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源软件。"
+              "pricing": "完全免费，开源软件。",
+              "download": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
             },
             {
               "id": "ollama",
               "name": "Ollama",
               "desc": "本地跑大模型，写提示词",
               "check": "cmd:ollama --version",
-              "winget": "Ollama.Ollama",
+              "winget": "",
               "url": "https://ollama.com/download",
               "why": "本地跑大模型，写提示词、想文案不用联网、不用花钱。",
               "without": "只能用网页版 AI，本地跑不了模型。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 ollama --version；下模型 ollama pull llama3.1，跑模型 ollama run llama3.1。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。",
+              "download": "https://ollama.com/download/OllamaSetup.exe"
             }
           ]
         },
@@ -935,51 +983,54 @@
               "name": "Python",
               "desc": "AI 声音工具都要它",
               "check": "cmd:python --version",
-              "winget": "Python.Python.3.12",
+              "winget": "",
               "url": "https://www.python.org/downloads/",
               "why": "AI 声音工具大多是 Python 写的，没它跑不起来。",
               "without": "GPT-SoVITS 这些都跑不起来。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 python --version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源。"
+              "pricing": "完全免费，开源。",
+              "download": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe"
             },
             {
               "id": "ffmpeg",
               "name": "FFmpeg",
               "desc": "音频转格式、切分必备",
               "check": "cmd:ffmpeg -version",
-              "winget": "Gyan.FFmpeg",
+              "winget": "",
               "url": "https://ffmpeg.org/download.html",
               "why": "音频转格式、切分、合并都要它，AI 声音工具底层都靠它。",
               "without": "音频处理不了，转格式、切分都做不了。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，工具从软件官网下载压缩包、解压并打开文件夹；这是便携版，把里面的程序文件放到固定位置（需要时把所在文件夹加到系统环境变量 Path），再按下面验证（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 ffmpeg.org 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 ffmpeg -version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源软件。"
+              "pricing": "完全免费，开源软件。",
+              "download": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
             },
             {
               "id": "audacity",
               "name": "Audacity",
               "desc": "免费音频剪辑、录音",
               "check": "reg:Audacity",
-              "winget": "Audacity.Audacity",
+              "winget": "",
               "url": "https://www.audacityteam.org/",
               "why": "免费的音频剪辑软件，录音、降噪、剪音频都行。",
               "without": "剪音频要去找收费软件。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“打开官网”，工具打开软件官网下载页，下载 Windows 版安装包手动装（这个软件没有稳定官网直链，所以不自动下载；不用微软商店/winget，商店版是阉割版）。装完回来点“重新检测”。",
                 "方法二：自己打开浏览器，去 www.audacityteam.org 下安装包，一路 Next。",
                 "验证：打开 Audacity，能录音、导入音频就是好了。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源。"
+              "pricing": "完全免费，开源。",
+              "download": ""
             },
             {
               "id": "gptsovits",
@@ -1000,7 +1051,8 @@
                 "注意：第一次装依赖要花点时间，显卡最好 8G 显存以上；只克隆自己的声音或已授权的声音，别乱用别人的。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源；自己本地跑，不花钱。"
+              "pricing": "完全免费，开源；自己本地跑，不花钱。",
+              "download": ""
             },
             {
               "id": "voicebox",
@@ -1021,7 +1073,8 @@
                 "听写：按全局热键，在任何应用里按住说话、松开就把转写结果贴进输入框。",
                 "验证：能录 3 秒音频克隆声音、输入文字合成语音就是好了。",
                 "注意：第一次下载模型要花点时间，看网速；显卡最好 8G 显存以上，CPU 也能跑就是慢点；只克隆自己的声音或已授权的声音，别乱用别人的。"
-              ]
+              ],
+              "download": ""
             }
           ]
         },
@@ -1033,68 +1086,72 @@
               "name": "Ollama",
               "desc": "本地跑大模型，写东西问问题",
               "check": "cmd:ollama --version",
-              "winget": "Ollama.Ollama",
+              "winget": "",
               "url": "https://ollama.com/download",
               "why": "本地跑大模型，写东西、问问题不用联网、不用花钱调 API。",
               "without": "只能用网页版 AI，本地跑不了模型。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 ollama.com 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 ollama --version；下模型 ollama pull llama3.1，跑模型 ollama run llama3.1。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。"
+              "pricing": "完全免费，开源；模型也是免费下载，本地跑不花钱。",
+              "download": "https://ollama.com/download/OllamaSetup.exe"
             },
             {
               "id": "python",
               "name": "Python",
               "desc": "跑 AI 文本工具、调接口",
               "check": "cmd:python --version",
-              "winget": "Python.Python.3.12",
+              "winget": "",
               "url": "https://www.python.org/downloads/",
               "why": "跑 AI 文本工具、调接口都要 Python。",
               "without": "很多 AI 文本工具装不了。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 www.python.org 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 python --version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，开源。"
+              "pricing": "完全免费，开源。",
+              "download": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe"
             },
             {
               "id": "lmstudio",
               "name": "LM Studio",
               "desc": "本地大模型的图形界面",
               "check": "reg:LM Studio",
-              "winget": "LMStudio.LMStudio",
+              "winget": "",
               "url": "https://lmstudio.ai/",
               "why": "本地跑大模型的图形界面，点一点就能聊天，不用敲命令。",
               "without": "只能用命令行跑模型，不方便。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 lmstudio.ai 下安装包，一路 Next。",
                 "验证：打开 LM Studio，搜一个模型下载，点开就能聊天就是好了。"
               ],
               "price": "免费",
-              "pricing": "完全免费，本地跑模型不花钱。"
+              "pricing": "完全免费，本地跑模型不花钱。",
+              "download": "https://lmstudio.ai/download/latest/win32/x64"
             },
             {
               "id": "vscode",
               "name": "VS Code",
               "desc": "写提示词、写代码",
               "check": "cmd:code --version",
-              "winget": "Microsoft.VisualStudioCode",
+              "winget": "",
               "url": "https://code.visualstudio.com/",
               "why": "写提示词、写代码、看 AI 生成的文本都方便。",
               "without": "用记事本也行，但没效率。",
               "tutorial": [
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），然后 winget 自动装最新版，装完自动删除安装包，不用打开浏览器。",
+                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可以改到别的盘），工具从软件官网下载安装包并自动打开，按安装程序提示装完，工具会回查（不用微软商店/winget，商店版是阉割版）。",
                 "方法二：自己打开浏览器，去 code.visualstudio.com 下安装包，一路 Next。",
                 "验证：新开 cmd 输入 code --version。"
               ],
               "price": "免费",
-              "pricing": "完全免费，微软官方。"
+              "pricing": "完全免费，微软官方。",
+              "download": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user"
             }
           ]
         },
@@ -1120,7 +1177,8 @@
                 "方法二：自己打开浏览器，去 open.bigmodel.cn 注册。",
                 "接本地 Agent：把 Key 填进 Goose/OpenCode 的模型设置，Base URL 填 https://open.bigmodel.cn/api/paas/v4/。",
                 "验证：本地 Agent 里选 GLM 模型发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-tokenhub",
@@ -1141,7 +1199,8 @@
                 "方法二：自己打开浏览器，去 cloud.tencent.com/product/tokenhub。",
                 "注意：每个账号每个模型只能领一次，不可转让；领取截止 2026-12-31，赶紧领。",
                 "验证：本地 Agent 里用 TokenHub 的 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-doubao",
@@ -1162,7 +1221,8 @@
                 "方法二：自己打开浏览器，去 volcengine.com/product/ark。",
                 "注意：安心体验默认关闭，得手动开；免费 Token 不抵插件和知识库。",
                 "验证：本地 Agent 里用豆包 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-qwen",
@@ -1183,7 +1243,8 @@
                 "方法二：自己打开浏览器，去 bailian.console.aliyun.com。",
                 "注意：90 天过期、只限华北 2，过期后就得付费。",
                 "验证：本地 Agent 里用百炼 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-siliconflow",
@@ -1204,7 +1265,8 @@
                 "方法二：自己打开浏览器，去 cloud.siliconflow.cn。",
                 "注意：免费额度口径各家说法不一，注册后以控制台实际显示为准，别按网上的数字做预算。",
                 "验证：本地 Agent 里用硅基流动 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-deepseek",
@@ -1225,7 +1287,8 @@
                 "方法二：自己打开浏览器，去 chat.deepseek.com。",
                 "注意：API 没有任何免费额度，想白嫖 API 得走硅基流动、TokenHub 这类聚合平台。",
                 "验证：聊天发一句话能回，就是好了；API 在本地 Agent 里发一句话能回就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-gemini",
@@ -1246,7 +1309,8 @@
                 "方法二：自己打开浏览器，去 aistudio.google.com。",
                 "注意：国内要科学上网；免费档数据可能被用于训练。",
                 "验证：本地 Agent 里用 Gemini Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-chatgpt",
@@ -1267,7 +1331,8 @@
                 "方法二：自己打开浏览器，去 chatgpt.com。",
                 "注意：文件上传每天只有 3 个、不能接本地模型，重度用或要本地部署就别只押它。",
                 "验证：发一句话能回，就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-claude",
@@ -1288,7 +1353,8 @@
                 "方法二：自己打开浏览器，去 claude.ai。",
                 "注意：免费条数不固定、没有 Opus、不能接本地模型，重度用要上 Pro。",
                 "验证：发一句话能回，就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-kimi",
@@ -1309,7 +1375,8 @@
                 "方法二：自己打开浏览器，去 platform.moonshot.cn。",
                 "注意：15 元券用完就得充钱，白嫖党不如选智谱或硅基流动。",
                 "验证：本地 Agent 里用 Kimi Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-wenxin",
@@ -1330,7 +1397,8 @@
                 "方法二：自己打开浏览器，去 wenxin.baidu.com。",
                 "注意：API 不是 OpenAI 兼容、接本地 Agent 工具最麻烦，免费 API 额度也最小（每月 10 万 Token）。",
                 "验证：发一句话能回，就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-bailian",
@@ -1351,7 +1419,8 @@
                 "方法二：自己打开浏览器，去 aliyun.com/product/bailian。",
                 "注意：90 天过期、只限华北 2，过期后按量计费。",
                 "验证：本地 Agent 里用百炼 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-ark",
@@ -1372,7 +1441,8 @@
                 "方法二：自己打开浏览器，去 volcengine.com/product/ark。",
                 "注意：调用前要先建接入点、安心体验默认关闭。",
                 "验证：本地 Agent 里用方舟 Key 发一句话，能回话就是通了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ai-jimeng",
@@ -1393,7 +1463,8 @@
                 "方法二：自己打开浏览器，去 jimeng.jianying.com。",
                 "注意：每天只有 60 积分、免费版有水印不能商用、不能接本地模型，重度创作要开会员。",
                 "验证：每天领到 60 积分、能生成一张图，就是好了。"
-              ]
+              ],
+              "download": ""
             }
           ]
         },
@@ -1419,7 +1490,8 @@
                 "方法一（推荐）：点左边的“安装”，直接打开 Goose GitHub 下载 Windows 客户端，装完在设置里选 Ollama、填模型 gpt-oss-20b。",
                 "方法二：自己打开浏览器，去 github.com/aaif-goose/goose 下客户端。",
                 "验证：打开 Goose，问一句话，本地模型能回话就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-opencode",
@@ -1437,10 +1509,11 @@
                 "免费/付费：免费。只付模型调用费；用 Ollama 本地模型 = 0 元；Console 免费模型轮换每天有上限。",
                 "本地模型对接：能。Ollama、LM Studio、vLLM 自动识别；支持 200+ 供应商。本地模型推荐 Qwen3.8-27B 或 qwen3:8b。",
                 "需要环境：Node.js；本地用需 Ollama。命令：npm install -g opencode。",
-                "方法一（推荐）：点左边的“安装”，先选安装路径（默认 C:\\Program Files，可改），然后 winget 自动装 Node.js，再在命令行装 OpenCode。",
+                "方法一（推荐）：先在“编程电脑”分支装好 Node.js（官网版，不用微软商店/winget），再按上面命令在命令行装，装完按下面验证。",
                 "方法二：自己打开浏览器，去 opencode.ai 按文档装。",
                 "验证：命令行输入 opencode --version，能显示版本号，再输入 ollama launch opencode --model qwen3.8，能对话就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-codex",
@@ -1458,11 +1531,12 @@
                 "免费/付费：免费。--oss + 本地模型 = 免费不限量；用 OpenAI 模型按订阅计费。",
                 "本地模型对接：能。--oss 标志直连本地 Ollama 或 LM Studio，免费不限量。默认本地模型 gpt-oss:20b（14GB）。Ollama 建议上下文不低于 64k。",
                 "需要环境：Node.js（npm install -g @openai/codex）；Ollama 0.13.4+。",
-                "方法一（推荐）：点左边的“安装”，先选安装路径，再用 winget 自动装 Node.js，然后命令行装 Codex。",
+                "方法一（推荐）：先在“编程电脑”分支装好 Node.js（官网版，不用微软商店/winget），再按上面命令在命令行装，装完按下面验证。",
                 "方法二：自己打开浏览器，去 github.com/openai/codex 按文档装。",
                 "注意：2026 年爆过 2 个 CVE（已在 0.131.0 修复），装之前先更新到最新版，别从搜索引擎广告里的假安装包下载。",
                 "验证：命令行输入 codex --version 能显示版本号，ollama launch codex 能对话就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-cline",
@@ -1483,7 +1557,8 @@
                 "方法一（推荐）：点左边的“安装”，打开 VS Code 扩展市场，搜 Cline（saoudrizwan.claude-dev）装上，再在设置里选 Ollama。",
                 "方法二：自己打开 VS Code，去扩展市场搜 Cline。",
                 "验证：VS Code 里打开 Cline，选 Ollama 模型发一句话，能回话就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-uitars",
@@ -1505,7 +1580,8 @@
                 "方法二：自己打开浏览器，去 github.com/bytedance/UI-TARS-desktop。",
                 "注意：控制电脑有风险（提示词注入可能让它乱点），建议在虚拟机里跑；项目较新，文档不全、偶有 bug。",
                 "验证：打开 UI-TARS，让它打开记事本打一句话，能操作就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-workbuddy",
@@ -1527,7 +1603,8 @@
                 "方法二：自己打开浏览器，去 workbuddy.tencent.com。",
                 "注意：限免只到 2026-12-31，之后恢复积分计费；免费的只是 Hy4 flash 一个模型。",
                 "验证：打开 WorkBuddy，让它改一个 Word 文档，能改就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-trae",
@@ -1549,7 +1626,8 @@
                 "方法二：自己打开浏览器，去 trae.ai。",
                 "注意：免费额度口径三个版本说法不一、不能接本地模型，重度用要看客户端内实际显示。",
                 "验证：打开 TRAE，新建一个项目让它写一段代码，能跑就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-copilot",
@@ -1571,7 +1649,8 @@
                 "方法二：自己打开 VS Code，去扩展市场搜 GitHub Copilot。",
                 "注意：聊天每月只有 50 次、不能接本地模型，重度用要上 Pro。",
                 "验证：VS Code 里写代码，能自动弹出补全建议就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-manus",
@@ -1593,7 +1672,8 @@
                 "方法二：自己打开浏览器，去 manus.im。",
                 "注意：免费版每月只有 1500 积分、每天 300，不够天天用，且不能接本地模型。",
                 "验证：给它一个任务（比如做一份调研报告），它自己做完就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-claudecode",
@@ -1611,11 +1691,12 @@
                 "免费/付费：付费。Pro $20/月起；无免费额度。",
                 "本地模型对接：能（非官方支持）。Ollama 0.14+ 能模拟 Anthropic API；ollama launch claude；或设环境变量 ANTHROPIC_BASE_URL=http://localhost:11434。官方不支持本地模型，出问题官方不负责。",
                 "需要环境：Node.js（npm install -g @anthropic-ai/claude-code）；本地用需 Ollama 0.14+。",
-                "方法一（推荐）：点左边的“安装”，先选安装路径，再用 winget 自动装 Node.js，然后命令行装 Claude Code，登录 Pro 账号。",
+                "方法一（推荐）：先在“编程电脑”分支装好 Node.js（官网版，不用微软商店/winget），再按上面命令在命令行装，装完按下面验证。",
                 "方法二：自己打开浏览器，去 claude.com/product/claude-code 按文档装。",
                 "注意：不免费（Pro $20/月起），本地模型是非官方支持，出了问题官方不管。",
                 "验证：命令行输入 claude --version 能显示版本号，能对话改代码就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-windsurf",
@@ -1637,7 +1718,8 @@
                 "方法二：自己打开浏览器，去 windsurf.com。",
                 "注意：免费额度具体数官方不公布、不能确认接本地模型，Pro $20/月比 Cursor Plus $8/月贵。",
                 "验证：打开 Windsurf 写代码，Tab 能自动弹出补全就是好了。"
-              ]
+              ],
+              "download": ""
             },
             {
               "id": "ag-cursor",
@@ -1659,7 +1741,8 @@
                 "方法二：自己打开浏览器，去 cursor.com。",
                 "注意：2026-11-30 改名改价后免费版限制更多、不能接本地模型，价格还在变动，以官网为准。",
                 "验证：打开 Cursor，写代码能自动补全、Agent 能改代码就是好了。"
-              ]
+              ],
+              "download": ""
             }
           ]
         }
