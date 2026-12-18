@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.79",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.79/pc-toolkit-V3.3.79.zip",
-  "sha256": "95e3425321f03b0fa6e0262faf638209ba73c038de739a57e4f99cc0e7941908",
-  "notes": "清理页四按钮弹大框，主界面整洁，运行日志放大，联系方式恢复"
+  "version": "V3.3.80",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.80/pc-toolkit-V3.3.80.zip",
+  "sha256": "199e6c13db06d3427c126e9ed7783175067558bdbb90c233025dcc3e3434be58",
+  "notes": "修复解压报无效（exe英文名）；内嵌HEIF/HEVC自动安装不跳商店"
 }
