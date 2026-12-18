@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.77",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.77/pc-toolkit-V3.3.77.zip",
-  "sha256": "ba687abc03a22e8bc13f4518ae1eea5a4b3fb4122dbd6f00eb7ed54c93503342",
-  "notes": "修复自动更新下载空zip问题"
+  "version": "V3.3.78",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.78/pc-toolkit-V3.3.78.zip",
+  "sha256": "286d6431f6bca4a0c1df687034ff66c2a556634ef81378afb6cbce586c72f8db",
+  "notes": "清理四类页签；内存清理环形占比+右侧进程整列；启动项/卸载左右分栏带图标弹窗大框；系统优化改名；布局遮挡修复。"
 }
