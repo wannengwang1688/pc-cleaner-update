@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.78",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.78/pc-toolkit-V3.3.78.zip",
-  "sha256": "286d6431f6bca4a0c1df687034ff66c2a556634ef81378afb6cbce586c72f8db",
-  "notes": "清理四类页签；内存清理环形占比+右侧进程整列；启动项/卸载左右分栏带图标弹窗大框；系统优化改名；布局遮挡修复。"
+  "version": "V3.3.79",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.79/pc-toolkit-V3.3.79.zip",
+  "sha256": "95e3425321f03b0fa6e0262faf638209ba73c038de739a57e4f99cc0e7941908",
+  "notes": "清理页四按钮弹大框，主界面整洁，运行日志放大，联系方式恢复"
 }
