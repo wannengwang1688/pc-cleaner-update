@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.76",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.76/-V3.3.76.zip",
-  "sha256": "4e48dce50c64aeb78980dc3ad82396839a443a684c25f67663d9f3d46ff8300f",
-  "notes": "装机助手五分支改官网下载，不用微软商店/winget"
+  "version": "V3.3.77",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.77/pc-toolkit-V3.3.77.zip",
+  "sha256": "ba687abc03a22e8bc13f4518ae1eea5a4b3fb4122dbd6f00eb7ed54c93503342",
+  "notes": "修复自动更新下载空zip问题"
 }
