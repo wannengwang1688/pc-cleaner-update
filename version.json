@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.81",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.81/pc-toolkit-V3.3.81.zip",
-  "sha256": "1ee74f8bf9824f5df6f7d42eea6a592882afaf7fb89610aec3f2d710a9f01081",
-  "notes": "修复 Win10 装 HEVC 报不兼容：换 Win10/Win11 都能装的兼容版，照片转换自动安装。"
+  "version": "V3.3.82",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.82/pc-toolkit-V3.3.82.zip",
+  "sha256": "8732bd9dbc254e437c32b9747faed5b030949fa5b602331a699d96045d13917b",
+  "notes": "修复照片视频转换点开始闪退：转换隔离子进程，解码器崩了只跳过该文件；Clash Verge 官方v2.6.0内嵌，Win10/Win11自动识别安装。"
 }
