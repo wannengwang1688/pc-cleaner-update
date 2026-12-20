@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.83",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.83/pc-toolkit-V3.3.83.zip",
-  "sha256": "59dde4da22681b2a3c90bf3c39bcf4453de4d673024ca7b2f5dd175a6cc4e3ca",
-  "notes": "更新弹窗三按钮：自动更新/手动下载（直链已复制可粘贴到NDM）/以后再说；下载改多线程分段+直连优先，速度大幅提升；一键安装点击时自动抓官网最新版，抓不到打开官网；微信最新版4.2.1；微信双开识别修复。"
+  "version": "V3.3.84",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.84/pc-toolkit-V3.3.84.zip",
+  "sha256": "54e6ca370727b0d4b0d81856ee50a216c70869649e35a6b52de9140520279919",
+  "notes": "V3.3.84：修明明装了却显示未安装（NDM/微信等）。全部应用安装识别补全：卸载表双视图、App Paths、开始菜单/桌面快捷方式、各盘常见目录+盘根下一层自定义文件夹（如 D:\\VX\\Weixin）、运行进程、右键手动指定位置记住。残留卸载记录不再误报已装。微信双开启动设工作目录、失败显示路径和错误。"
 }
