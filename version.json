@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.84",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.84/pc-toolkit-V3.3.84.zip",
-  "sha256": "54e6ca370727b0d4b0d81856ee50a216c70869649e35a6b52de9140520279919",
-  "notes": "V3.3.84：修明明装了却显示未安装（NDM/微信等）。全部应用安装识别补全：卸载表双视图、App Paths、开始菜单/桌面快捷方式、各盘常见目录+盘根下一层自定义文件夹（如 D:\\VX\\Weixin）、运行进程、右键手动指定位置记住。残留卸载记录不再误报已装。微信双开启动设工作目录、失败显示路径和错误。"
+  "version": "V3.3.85",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.85/pc-toolkit-V3.3.85.zip",
+  "sha256": "8eb054b5e957f34c219ee638bedbde00dc647c3b6f2a7c839b3c849109955d59",
+  "notes": "V3.3.85：微信双开真修好（CI 真装官网微信 4.2.1.57 真实验）。旧双开间隔 800ms 两次启动，已开一个微信时只会激活旧窗口、开不出第二个；新双开没开时两次紧挨启动、已开时先关单实例互斥体再启动，两种情况都实测出两个登录窗口。更新后请重新点一次应用安装里的微信双开装到桌面，再双击桌面双开。"
 }
