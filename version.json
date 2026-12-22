@@ -1,6 +1,6 @@
 {
-  "version": "V3.3.85",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.85/pc-toolkit-V3.3.85.zip",
-  "sha256": "8eb054b5e957f34c219ee638bedbde00dc647c3b6f2a7c839b3c849109955d59",
-  "notes": "V3.3.85：微信双开真修好（CI 真装官网微信 4.2.1.57 真实验）。旧双开间隔 800ms 两次启动，已开一个微信时只会激活旧窗口、开不出第二个；新双开没开时两次紧挨启动、已开时先关单实例互斥体再启动，两种情况都实测出两个登录窗口。更新后请重新点一次应用安装里的微信双开装到桌面，再双击桌面双开。"
+  "version": "V3.3.86",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.86/pc-toolkit-V3.3.86.zip",
+  "sha256": "bdcc390a9d6920650160b9e0769263e03798a452bb9cfce6ddcb6fc2eedb9b8a",
+  "notes": "微信双开改回bat：桌面生成微信双开.bat双击多开，不动微信进程。更新后重新点微信双开装到桌面。"
 }
