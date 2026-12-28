@@ -1,6 +1,10 @@
 {
-  "version": "V3.3.86",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.86/pc-toolkit-V3.3.86.zip",
-  "sha256": "bdcc390a9d6920650160b9e0769263e03798a452bb9cfce6ddcb6fc2eedb9b8a",
-  "notes": "微信双开改回bat：桌面生成微信双开.bat双击多开，不动微信进程。更新后重新点微信双开装到桌面。"
+  "version": "V3.3.87",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
+  "url_gitee": "https://gitee.com/wangnengwang/pc-components/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
+  "url_github": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
+  "sha256": "ef567d37e10e3cefb948545416d88b4550e24a5b7931a7072287215ebdbdc3f2",
+  "size": 4083498,
+  "gitee_parts": [],
+  "notes": "过渡版：主程序瘦身到约5MB，大组件按需下载（Gitee主源/GitHub备源自动切换）；驱动先救活后安装、只装匹配驱动；运行库全代统一检测补装；Win10/Win11分别匹配；启动只检测不自动修复；更新保留三版可回退。"
 }
