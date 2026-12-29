@@ -1,10 +1,10 @@
 {
-  "version": "V3.3.88",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
-  "url_gitee": "https://gitee.com/wangnengwang/pc-components/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
-  "url_github": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
-  "sha256": "c94d078c31f3fc246b88d787bcc931db633b3eb364b203cb4c442038bb8698f4",
-  "size": 4086395,
+  "version": "V3.3.89",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.89/pc-toolkit-V3.3.89.zip",
+  "url_gitee": "https://gitee.com/wangnengwang/pc-components/releases/download/V3.3.89/pc-toolkit-V3.3.89.zip",
+  "url_github": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.89/pc-toolkit-V3.3.89.zip",
+  "sha256": "e45b52073f97a8b3627b174e5cde0f1af9ab8e3221db24bab00fdf8f75414059",
+  "size": 4086497,
   "gitee_parts": [],
-  "notes": "界面美化版：工具箱大卡片不拥挤、顶部体检提示不截断、全程序排版疏密统一；日志改大白话，系统杀毒未运行时自动跳过加白，不再刷英文错误吓人。"
+  "notes": "顶部体检提示不再截断；新手装机只留顶部一键装好一个入口"
 }
