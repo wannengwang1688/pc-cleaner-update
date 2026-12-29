@@ -1,10 +1,10 @@
 {
-  "version": "V3.3.87",
-  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
-  "url_gitee": "https://gitee.com/wangnengwang/pc-components/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
-  "url_github": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.87/pc-toolkit-V3.3.87.zip",
-  "sha256": "ef567d37e10e3cefb948545416d88b4550e24a5b7931a7072287215ebdbdc3f2",
-  "size": 4083498,
+  "version": "V3.3.88",
+  "url": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
+  "url_gitee": "https://gitee.com/wangnengwang/pc-components/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
+  "url_github": "https://github.com/wannengwang1688/pc-cleaner-update/releases/download/V3.3.88/pc-toolkit-V3.3.88.zip",
+  "sha256": "c94d078c31f3fc246b88d787bcc931db633b3eb364b203cb4c442038bb8698f4",
+  "size": 4086395,
   "gitee_parts": [],
-  "notes": "过渡版：主程序瘦身到约5MB，大组件按需下载（Gitee主源/GitHub备源自动切换）；驱动先救活后安装、只装匹配驱动；运行库全代统一检测补装；Win10/Win11分别匹配；启动只检测不自动修复；更新保留三版可回退。"
+  "notes": "界面美化版：工具箱大卡片不拥挤、顶部体检提示不截断、全程序排版疏密统一；日志改大白话，系统杀毒未运行时自动跳过加白，不再刷英文错误吓人。"
 }
